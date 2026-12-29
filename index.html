@@ -162,6 +162,7 @@
   .py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
   .py-12 { padding-top: 3rem; padding-bottom: 3rem; }
   .py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+  .pt-0\.5 { padding-top: 0.125rem; }
   .pt-1 { padding-top: 0.25rem; }
   .pt-2 { padding-top: 0.5rem; }
   .pt-3 { padding-top: 0.75rem; }
@@ -240,6 +241,7 @@
   .min-w-\[1060px\] { min-width: 1060px; }
   .min-w-\[1160px\] { min-width: 1160px; }
   .min-w-\[1180px\] { min-width: 1180px; }
+  .min-w-\[1260px\] { min-width: 1260px; }
   .border-collapse { border-collapse: collapse; }
   .bg-\[var\(--border\)\] { background-color: var(--border); }
   .text-\[var\(--primary\)\] { color: var(--primary); }
@@ -400,9 +402,10 @@ class="hidden px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--c
 <div id="tooltip" class="chart-tooltip bg-[var(--card)] border border-[var(--border)] rounded-lg px-3 py-2 shadow-lg text-xs text-[var(--foreground)]"></div>
 <script id="dashboard-data" type="application/json">
 {
-"meta":{"store_name":"官方旗舰店","dashboard_title":"官方旗舰店 · 主播与场控数据看板","generated_at":"2026-12-29T02:14:03Z","extracted_at":"2026-12-29T02:12:00Z","archive_imported_at":"2026-12-29T02:14:03Z","total_sheets":108,"order_sheets_count":96,"data_range":{"all_start":"2026-01-01","all_end":"2026-12-28","reconciled_start":"2026-01-01","reconciled_end":"2026-12-23"},"months_2026":["2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11","2026-12"],"years_available":[2026,2027],"sources":{"2026_review":{"label":"2026年【官方旗舰店】复盘表","year":2026,"type":"review","url":"https://docs.qq.com/sheet/DSUlIS1FTd3NzbndR?tab=xrv8ca","archive_xlsx":"/home/antigravity/live-dashboard/data/2026_full_archive.xlsx","status":"active","note":"已从上传 Excel 导入全年 1–12 月完整归档（108 张工作表、1,460 场、25,972 单），12 月在线表继续每日 10:00 自动同步。"},"2027_review":{"label":"2027抖音总复盘表","year":2027,"type":"review","url":"https://docs.qq.com/sheet/DVmRQY0hIV0FPYXB4","status":"active","note":"已绑定公开只读链接（当前含「1月总复盘表」及 2 个订单明细模板页签，列结构与 2026 年完全一致；目前 0 条数据，填报后每日 10:00 自动同步）。"},"overtime":{"label":"主播&场控加班补贴统计表","years":[2026,2027],"type":"overtime","url":"https://docs.qq.com/sheet/DSVFQVWhabVR6cXRr?tab=BB08J2","status":"active","note":"沿用同一链接，含 2026年统计表（7–12月，已填7–11月）与 2027年统计表（1–6月，待填）；第 4 行为隐藏行。"},"targets":{"label":"抖音自营 2026 & 2027 年自播业绩目标（官方旗舰店）","years":[2026,2027],"type":"targets","archive_xlsx":"/home/antigravity/live-dashboard/data/targets_2026_2027.xlsx","status":"active","note":"已导入官方旗舰店 2026 年（1–8月 4人编制 + 9–12月新5人编制）与 2027 年（5人编制，单人全年 B 收入 465 万）月度 B/A/S/X 业绩与净收入目标；成交单量不设目标。"}},"schedule":{"cron":"0 10 * * *","time_zone":"Asia/Shanghai","display":"每日 10:00 (北京时间)"}},
-"roster":[{"id":"tianyuan","short_name":"天媛","full_name":"邓天媛","role":"streamer","role_label":"主播","active":true,"aliases":["天媛","邓天媛"],"color_var":"--chart-5"},{"id":"yiting","short_name":"伊婷","full_name":"巫伊婷","role":"streamer","role_label":"主播","active":true,"aliases":["伊婷","巫伊婷","依婷"],"color_var":"--chart-2"},{"id":"xuezi","short_name":"雪子","full_name":"郭雪子","role":"streamer","role_label":"主播","active":true,"aliases":["雪子","郭雪子"],"color_var":"--chart-1"},{"id":"xiaoyan","short_name":"小艳","full_name":"从小艳","role":"streamer","role_label":"主播","active":true,"aliases":["小艳","从小艳"],"color_var":"--chart-3"},{"id":"tengteng","short_name":"腾腾","full_name":"滕腾","role":"streamer","role_label":"主播","active":true,"aliases":["腾腾","滕腾"],"color_var":"--chart-4"},{"id":"liuqian","short_name":"刘倩","full_name":"刘倩","role":"streamer","role_label":"历史主播","active":false,"aliases":["刘倩"],"color_var":"--chart-6"},{"id":"fanchen","short_name":"繁陈","full_name":"繁陈","role":"streamer","role_label":"历史主播","active":false,"aliases":["繁陈"],"color_var":"--chart-2"},{"id":"jiayi","short_name":"嘉怡","full_name":"嘉怡","role":"streamer","role_label":"历史主播","active":false,"aliases":["嘉怡"],"color_var":"--chart-4"},{"id":"hejunying","short_name":"何俊颖","full_name":"何俊颖","role":"controller","role_label":"场控","active":true,"aliases":["何俊颖","俊颖"],"color_var":"--chart-6"},{"id":"chenmengjia","short_name":"陈梦佳","full_name":"陈梦佳","role":"controller","role_label":"场控","active":true,"aliases":["陈梦佳","梦佳"],"color_var":"--chart-2"}],
+"meta":{"store_name":"官方旗舰店","dashboard_title":"官方旗舰店 · 主播与场控数据看板","generated_at":"2026-12-29T07:43:54Z","extracted_at":"2026-12-29T02:12:00Z","archive_imported_at":"2026-12-29T07:43:54Z","total_sheets":108,"order_sheets_count":96,"data_range":{"all_start":"2026-01-01","all_end":"2026-12-28","reconciled_start":"2026-01-01","reconciled_end":"2026-12-23"},"months_2026":["2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11","2026-12"],"years_available":[2026,2027],"sources":{"2026_review":{"label":"2026年【官方旗舰店】复盘表","year":2026,"type":"review","url":"https://docs.qq.com/sheet/DSUlIS1FTd3NzbndR?tab=xrv8ca","archive_xlsx":"/home/antigravity/live-dashboard/data/2026_full_archive.xlsx","status":"active","note":"已从上传 Excel 导入全年 1–12 月完整归档（108 张工作表、1,460 场、25,972 单），12 月在线表继续每日 10:00 自动同步。"},"2027_review":{"label":"2027抖音总复盘表","year":2027,"type":"review","url":"https://docs.qq.com/sheet/DVmRQY0hIV0FPYXB4","status":"active","note":"已绑定公开只读链接（当前含「1月总复盘表」及 2 个订单明细模板页签，列结构与 2026 年完全一致；目前 0 条数据，填报后每日 10:00 自动同步）。"},"overtime":{"label":"主播&场控加班补贴统计表","years":[2026,2027],"type":"overtime","url":"https://docs.qq.com/sheet/DSVFQVWhabVR6cXRr?tab=BB08J2","status":"active","note":"沿用同一链接，含 2026年统计表（7–12月，已填7–11月）与 2027年统计表（1–6月，待填）；第 4 行为隐藏行。"},"targets":{"label":"抖音自营 2026 & 2027 年自播业绩目标（官方旗舰店）","years":[2026,2027],"type":"targets","archive_xlsx":"/home/antigravity/live-dashboard/data/targets_2026_2027.xlsx","status":"active","note":"已导入官方旗舰店 2026 年（1–8月 4人编制 + 9–12月新5人编制）与 2027 年（5人编制，单人全年 B 收入 465 万）月度 B/A/S/X 业绩与净收入目标；成交单量不设目标。"},"monthly_settlement":{"label":"2026年 1–11月 月度实销与收入核算表（月结归档）","year":2026,"type":"settlement","archive_dir":"/home/antigravity/live-dashboard/data/monthly_settlement","status":"active","note":"已归档 2026 年 1–11 月月结实销、实际净收入与实际退货率（仅提取业务核算指标，不含任何个人薪酬/提成明细）；12 月未月结按计划退货率 50% 暂估，后续按月上传增量更新。"}},"schedule":{"cron":"0 10 * * *","time_zone":"Asia/Shanghai","display":"每日 10:00 (北京时间)"}},
+"roster":[{"id":"tianyuan","short_name":"天媛","full_name":"邓天媛","role":"streamer","role_label":"主播","active":true,"aliases":["天媛","邓天媛"],"color_var":"--chart-5"},{"id":"yiting","short_name":"伊婷","full_name":"巫伊婷","role":"streamer","role_label":"主播","active":true,"aliases":["伊婷","巫伊婷","依婷"],"color_var":"--chart-2"},{"id":"xuezi","short_name":"雪子","full_name":"郭雪子","role":"streamer","role_label":"主播","active":true,"aliases":["雪子","郭雪子"],"color_var":"--chart-1"},{"id":"xiaoyan","short_name":"小艳","full_name":"从小艳","role":"streamer","role_label":"主播","active":true,"aliases":["小艳","从小艳"],"color_var":"--chart-3"},{"id":"tengteng","short_name":"腾腾","full_name":"滕腾","role":"streamer","role_label":"主播","active":true,"aliases":["腾腾","滕腾"],"color_var":"--chart-4"},{"id":"liuqian","short_name":"刘倩","full_name":"刘倩","role":"streamer","role_label":"历史主播","active":false,"aliases":["刘倩"],"color_var":"--chart-6"},{"id":"fanchen","short_name":"繁陈","full_name":"繁陈","role":"streamer","role_label":"历史主播","active":false,"aliases":["繁陈"],"color_var":"--chart-2"},{"id":"jiayi","short_name":"嘉怡","full_name":"嘉怡","role":"streamer","role_label":"历史主播","active":false,"aliases":["嘉怡","曹嘉怡"],"color_var":"--chart-4"},{"id":"hejunying","short_name":"何俊颖","full_name":"何俊颖","role":"controller","role_label":"场控","active":true,"aliases":["何俊颖","俊颖"],"color_var":"--chart-6"},{"id":"chenmengjia","short_name":"陈梦佳","full_name":"陈梦佳","role":"controller","role_label":"场控","active":true,"aliases":["陈梦佳","梦佳"],"color_var":"--chart-2"}],
 "targets":{"store":"官方旗舰店","unit":"万元","tax_divisor":1.13,"multipliers":{"A":1.2,"S":1.4,"X":1.68},"2026":{"note":"官方旗舰店 2026 年生效口径：1–8月 4人编制 + 9–12月新5人编制（9月调整后）；净收入 = GMV×(1-退货率)÷1.13。","annual":{"team_gmv":{"B":4575.0,"A":5490.0,"S":6405.0,"X":7686.0},"ind_gmv":{"B":1063.75,"A":1276.5,"S":1489.25,"X":1787.1},"team_inc":{"B":2008.05,"A":2409.66,"S":2811.27,"X":3373.53},"ind_inc":{"B":466.62,"A":559.94,"S":653.26,"X":783.91}},"months":{"2026-01":{"m":1,"label":"1月","hc":4,"adjusted":false,"rr":0.5,"team_gmv":{"B":320.0,"A":384.0,"S":448.0,"X":537.6},"ind_gmv":{"B":80.0,"A":96.0,"S":112.0,"X":134.4},"team_inc":{"B":141.59,"A":169.91,"S":198.23,"X":237.88},"ind_inc":{"B":35.4,"A":42.48,"S":49.56,"X":59.47}},"2026-02":{"m":2,"label":"2月","hc":4,"adjusted":false,"rr":0.5,"team_gmv":{"B":243.0,"A":291.6,"S":340.2,"X":408.24},"ind_gmv":{"B":60.75,"A":72.9,"S":85.05,"X":102.06},"team_inc":{"B":107.52,"A":129.03,"S":150.53,"X":180.64},"ind_inc":{"B":26.88,"A":32.26,"S":37.63,"X":45.16}},"2026-03":{"m":3,"label":"3月","hc":4,"adjusted":false,"rr":0.5,"team_gmv":{"B":292.0,"A":350.4,"S":408.8,"X":490.56},"ind_gmv":{"B":73.0,"A":87.6,"S":102.2,"X":122.64},"team_inc":{"B":129.2,"A":155.04,"S":180.88,"X":217.06},"ind_inc":{"B":32.3,"A":38.76,"S":45.22,"X":54.27}},"2026-04":{"m":4,"label":"4月","hc":4,"adjusted":false,"rr":0.5,"team_gmv":{"B":240.0,"A":288.0,"S":336.0,"X":403.2},"ind_gmv":{"B":60.0,"A":72.0,"S":84.0,"X":100.8},"team_inc":{"B":106.19,"A":127.43,"S":148.67,"X":178.41},"ind_inc":{"B":26.55,"A":31.86,"S":37.17,"X":44.6}},"2026-05":{"m":5,"label":"5月","hc":4,"adjusted":false,"rr":0.52,"team_gmv":{"B":400.0,"A":480.0,"S":560.0,"X":672.0},"ind_gmv":{"B":100.0,"A":120.0,"S":140.0,"X":168.0},"team_inc":{"B":169.91,"A":203.89,"S":237.88,"X":285.45},"ind_inc":{"B":42.48,"A":50.97,"S":59.47,"X":71.36}},"2026-06":{"m":6,"label":"6月","hc":4,"adjusted":false,"rr":0.5,"team_gmv":{"B":520.0,"A":624.0,"S":728.0,"X":873.6},"ind_gmv":{"B":130.0,"A":156.0,"S":182.0,"X":218.4},"team_inc":{"B":230.09,"A":276.11,"S":322.12,"X":386.55},"ind_inc":{"B":57.52,"A":69.03,"S":80.53,"X":96.64}},"2026-07":{"m":7,"label":"7月","hc":4,"adjusted":false,"rr":0.5,"team_gmv":{"B":440.0,"A":528.0,"S":616.0,"X":739.2},"ind_gmv":{"B":110.0,"A":132.0,"S":154.0,"X":184.8},"team_inc":{"B":194.69,"A":233.63,"S":272.57,"X":327.08},"ind_inc":{"B":48.67,"A":58.41,"S":68.14,"X":81.77}},"2026-08":{"m":8,"label":"8月","hc":4,"adjusted":false,"rr":0.52,"team_gmv":{"B":520.0,"A":624.0,"S":728.0,"X":873.6},"ind_gmv":{"B":130.0,"A":156.0,"S":182.0,"X":218.4},"team_inc":{"B":220.88,"A":265.06,"S":309.24,"X":371.09},"ind_inc":{"B":55.22,"A":66.27,"S":77.31,"X":92.77}},"2026-09":{"m":9,"label":"9月","hc":5,"adjusted":true,"rr":0.5,"team_gmv":{"B":325.0,"A":390.0,"S":455.0,"X":546.0},"ind_gmv":{"B":65.0,"A":78.0,"S":91.0,"X":109.2},"team_inc":{"B":143.81,"A":172.57,"S":201.33,"X":241.59},"ind_inc":{"B":28.76,"A":34.51,"S":40.27,"X":48.32}},"2026-10":{"m":10,"label":"10月","hc":5,"adjusted":false,"rr":0.5,"team_gmv":{"B":425.0,"A":510.0,"S":595.0,"X":714.0},"ind_gmv":{"B":85.0,"A":102.0,"S":119.0,"X":142.8},"team_inc":{"B":188.05,"A":225.66,"S":263.27,"X":315.93},"ind_inc":{"B":37.61,"A":45.13,"S":52.65,"X":63.19}},"2026-11":{"m":11,"label":"11月","hc":5,"adjusted":false,"rr":0.5,"team_gmv":{"B":400.0,"A":480.0,"S":560.0,"X":672.0},"ind_gmv":{"B":80.0,"A":96.0,"S":112.0,"X":134.4},"team_inc":{"B":176.99,"A":212.39,"S":247.79,"X":297.35},"ind_inc":{"B":35.4,"A":42.48,"S":49.56,"X":59.47}},"2026-12":{"m":12,"label":"12月","hc":5,"adjusted":false,"rr":0.5,"team_gmv":{"B":450.0,"A":540.0,"S":630.0,"X":756.0},"ind_gmv":{"B":90.0,"A":108.0,"S":126.0,"X":151.2},"team_inc":{"B":199.12,"A":238.94,"S":278.76,"X":334.51},"ind_inc":{"B":39.82,"A":47.79,"S":55.75,"X":66.9}}}},"2027":{"note":"官方旗舰店 2027 年五人编制口径：单人全年 B 值净收入目标 465 万元，按 2026 年淡旺季节奏权重拆分。","annual":{"team_gmv":{"B":5900.24,"A":7080.28,"S":8260.33,"X":9912.4},"ind_gmv":{"B":1180.05,"A":1416.06,"S":1652.07,"X":1982.48},"team_inc":{"B":2325.0,"A":2790.0,"S":3255.0,"X":3906.0},"ind_inc":{"B":465.0,"A":558.0,"S":651.0,"X":781.2}},"months":{"2027-01":{"m":1,"label":"1月","hc":5,"weight":0.072,"rr":0.55,"team_gmv":{"B":401.78,"A":482.13,"S":562.49,"X":674.99},"ind_gmv":{"B":80.36,"A":96.43,"S":112.5,"X":135.0},"team_inc":{"B":160.0,"A":192.0,"S":224.0,"X":268.8},"ind_inc":{"B":32.0,"A":38.4,"S":44.8,"X":53.76}},"2027-02":{"m":2,"label":"2月","hc":5,"weight":0.055,"rr":0.55,"team_gmv":{"B":322.68,"A":387.21,"S":451.75,"X":542.1},"ind_gmv":{"B":64.54,"A":77.44,"S":90.35,"X":108.42},"team_inc":{"B":128.5,"A":154.2,"S":179.9,"X":215.88},"ind_inc":{"B":25.7,"A":30.84,"S":35.98,"X":43.18}},"2027-03":{"m":3,"label":"3月","hc":5,"weight":0.066,"rr":0.55,"team_gmv":{"B":439.44,"A":527.33,"S":615.22,"X":738.27},"ind_gmv":{"B":87.89,"A":105.47,"S":123.04,"X":147.65},"team_inc":{"B":175.0,"A":210.0,"S":245.0,"X":294.0},"ind_inc":{"B":35.0,"A":42.0,"S":49.0,"X":58.8}},"2027-04":{"m":4,"label":"4月","hc":5,"weight":0.054,"rr":0.55,"team_gmv":{"B":318.91,"A":382.69,"S":446.48,"X":535.77},"ind_gmv":{"B":63.78,"A":76.54,"S":89.3,"X":107.15},"team_inc":{"B":127.0,"A":152.4,"S":177.8,"X":213.36},"ind_inc":{"B":25.4,"A":30.48,"S":35.56,"X":42.67}},"2027-05":{"m":5,"label":"5月","hc":5,"weight":0.09,"rr":0.57,"team_gmv":{"B":696.4,"A":835.67,"S":974.95,"X":1169.94},"ind_gmv":{"B":139.28,"A":167.13,"S":194.99,"X":233.99},"team_inc":{"B":265.0,"A":318.0,"S":371.0,"X":445.2},"ind_inc":{"B":53.0,"A":63.6,"S":74.2,"X":89.04}},"2027-06":{"m":6,"label":"6月","hc":5,"weight":0.117,"rr":0.55,"team_gmv":{"B":590.11,"A":708.13,"S":826.16,"X":991.39},"ind_gmv":{"B":118.02,"A":141.63,"S":165.23,"X":198.28},"team_inc":{"B":235.0,"A":282.0,"S":329.0,"X":394.8},"ind_inc":{"B":47.0,"A":56.4,"S":65.8,"X":78.96}},"2027-07":{"m":7,"label":"7月","hc":5,"weight":0.099,"rr":0.55,"team_gmv":{"B":502.22,"A":602.67,"S":703.11,"X":843.73},"ind_gmv":{"B":100.44,"A":120.53,"S":140.62,"X":168.75},"team_inc":{"B":200.0,"A":240.0,"S":280.0,"X":336.0},"ind_inc":{"B":40.0,"A":48.0,"S":56.0,"X":67.2}},"2027-08":{"m":8,"label":"8月","hc":5,"weight":0.117,"rr":0.57,"team_gmv":{"B":696.4,"A":835.67,"S":974.95,"X":1169.94},"ind_gmv":{"B":139.28,"A":167.13,"S":194.99,"X":233.99},"team_inc":{"B":265.0,"A":318.0,"S":371.0,"X":445.2},"ind_inc":{"B":53.0,"A":63.6,"S":74.2,"X":89.04}},"2027-09":{"m":9,"label":"9月","hc":5,"weight":0.099,"rr":0.55,"team_gmv":{"B":452.0,"A":542.4,"S":632.8,"X":759.36},"ind_gmv":{"B":90.4,"A":108.48,"S":126.56,"X":151.87},"team_inc":{"B":180.0,"A":216.0,"S":252.0,"X":302.4},"ind_inc":{"B":36.0,"A":43.2,"S":50.4,"X":60.48}},"2027-10":{"m":10,"label":"10月","hc":5,"weight":0.077,"rr":0.55,"team_gmv":{"B":577.56,"A":693.07,"S":808.58,"X":970.29},"ind_gmv":{"B":115.51,"A":138.61,"S":161.72,"X":194.06},"team_inc":{"B":230.0,"A":276.0,"S":322.0,"X":386.4},"ind_inc":{"B":46.0,"A":55.2,"S":64.4,"X":77.28}},"2027-11":{"m":11,"label":"11月","hc":5,"weight":0.072,"rr":0.55,"team_gmv":{"B":424.38,"A":509.25,"S":594.13,"X":712.95},"ind_gmv":{"B":84.88,"A":101.85,"S":118.83,"X":142.59},"team_inc":{"B":169.0,"A":202.8,"S":236.6,"X":283.92},"ind_inc":{"B":33.8,"A":40.56,"S":47.32,"X":56.78}},"2027-12":{"m":12,"label":"12月","hc":5,"weight":0.081,"rr":0.55,"team_gmv":{"B":478.37,"A":574.04,"S":669.71,"X":803.66},"ind_gmv":{"B":95.67,"A":114.81,"S":133.94,"X":160.73},"team_inc":{"B":190.5,"A":228.6,"S":266.7,"X":320.04},"ind_inc":{"B":38.1,"A":45.72,"S":53.34,"X":64.01}}}}},
+"settlement":{"2026":{"settled_months":["2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11"],"months":{"2026-01":{"gmv":3422987.0,"sales":1871180.0,"income":1655911.5,"rr":0.4533,"streamers":4},"2026-02":{"gmv":4089573.0,"sales":2792438.0,"income":2471184.07,"rr":0.3172,"streamers":6},"2026-03":{"gmv":4127817.0,"sales":2412157.0,"income":2134652.21,"rr":0.4156,"streamers":5},"2026-04":{"gmv":3256353.0,"sales":2023407.0,"income":1790625.66,"rr":0.3786,"streamers":7},"2026-05":{"gmv":8545052.0,"sales":6078956.0,"income":5379607.08,"rr":0.2886,"streamers":7},"2026-06":{"gmv":3533990.0,"sales":2874222.0,"income":2543559.29,"rr":0.1867,"streamers":6},"2026-07":{"gmv":2460666.52,"sales":1612122.76,"income":1426657.31,"rr":0.3448,"streamers":6},"2026-08":{"gmv":5428465.0,"sales":4206930.0,"income":3722946.9,"rr":0.225,"streamers":6},"2026-09":{"gmv":1996148.93,"sales":1229480.09,"income":1088035.48,"rr":0.3841,"streamers":6},"2026-10":{"gmv":2527003.0,"sales":1773912.0,"income":1569833.63,"rr":0.298,"streamers":6},"2026-11":{"gmv":1533396.0,"sales":1044669.0,"income":924485.84,"rr":0.3187,"streamers":5}},"annual":{"gmv":40921451.45,"sales":27919473.85,"income":24707498.98,"rr":0.3177,"months_count":11},"streamers":{"yiting":{"2026-01":{"gmv":704005.0,"sales":414375.0,"income":366703.54,"rr":0.4114,"cross":false},"2026-02":{"gmv":1086870.0,"sales":764929.0,"income":676928.32,"rr":0.2962,"cross":false},"2026-03":{"gmv":893524.0,"sales":518763.0,"income":459082.3,"rr":0.4194,"cross":false},"2026-04":{"gmv":673361.0,"sales":406421.0,"income":359664.6,"rr":0.3964,"cross":false},"2026-05":{"gmv":1552459.0,"sales":1058099.0,"income":936370.8,"rr":0.3184,"cross":false},"2026-06":{"gmv":391616.0,"sales":281989.0,"income":249547.79,"rr":0.2799,"cross":true},"2026-07":{"gmv":197566.98,"sales":110694.19,"income":97959.46,"rr":0.4397,"cross":true},"2026-08":{"gmv":501474.0,"sales":376956.0,"income":333589.38,"rr":0.2483,"cross":true},"2026-09":{"gmv":337368.09,"sales":205319.06,"income":181698.28,"rr":0.3914,"cross":false},"2026-10":{"gmv":441042.0,"sales":304821.0,"income":269753.1,"rr":0.3089,"cross":false},"2026-11":{"gmv":358865.0,"sales":224650.0,"income":198805.31,"rr":0.374,"cross":false}},"liuqian":{"2026-01":{"gmv":905519.0,"sales":460930.0,"income":407902.65,"rr":0.491,"cross":false},"2026-02":{"gmv":275768.0,"sales":183032.0,"income":161975.22,"rr":0.3363,"cross":false},"2026-03":{"gmv":896324.0,"sales":524122.0,"income":463824.78,"rr":0.4153,"cross":false},"2026-04":{"gmv":621571.0,"sales":369411.0,"income":326912.39,"rr":0.4057,"cross":false},"2026-05":{"gmv":1568428.0,"sales":1111843.0,"income":983931.86,"rr":0.2911,"cross":false},"2026-06":{"gmv":690265.0,"sales":550645.0,"income":487296.46,"rr":0.2023,"cross":false},"2026-07":{"gmv":393181.4,"sales":269345.4,"income":238358.76,"rr":0.315,"cross":false},"2026-08":{"gmv":915560.0,"sales":748823.0,"income":662675.22,"rr":0.1821,"cross":false},"2026-09":{"gmv":319225.78,"sales":189009.66,"income":167265.19,"rr":0.4079,"cross":false},"2026-10":{"gmv":200396.0,"sales":128530.0,"income":113743.36,"rr":0.3586,"cross":false}},"tianyuan":{"2026-01":{"gmv":787661.0,"sales":521841.0,"income":461806.19,"rr":0.3375,"cross":false},"2026-02":{"gmv":1059819.0,"sales":731684.0,"income":647507.96,"rr":0.3096,"cross":false},"2026-03":{"gmv":754731.0,"sales":476176.0,"income":421394.69,"rr":0.3691,"cross":false},"2026-04":{"gmv":689219.0,"sales":425013.0,"income":376117.7,"rr":0.3833,"cross":false},"2026-05":{"gmv":1670540.0,"sales":1129326.0,"income":999403.54,"rr":0.324,"cross":false},"2026-06":{"gmv":692735.0,"sales":553989.0,"income":490255.75,"rr":0.2003,"cross":false},"2026-07":{"gmv":525865.77,"sales":313243.98,"income":277207.06,"rr":0.4043,"cross":false},"2026-08":{"gmv":1063146.0,"sales":806003.0,"income":713276.99,"rr":0.2419,"cross":false},"2026-09":{"gmv":321477.57,"sales":210144.97,"income":185969.0,"rr":0.3463,"cross":false},"2026-10":{"gmv":426511.0,"sales":311314.0,"income":275499.12,"rr":0.2701,"cross":false},"2026-11":{"gmv":293990.0,"sales":209433.0,"income":185338.94,"rr":0.2876,"cross":false}},"fanchen":{"2026-01":{"gmv":1025802.0,"sales":474034.0,"income":419499.12,"rr":0.5379,"cross":false},"2026-02":{"gmv":1040645.0,"sales":704244.0,"income":623224.78,"rr":0.3233,"cross":false},"2026-03":{"gmv":845403.0,"sales":492636.0,"income":435961.06,"rr":0.4173,"cross":false}},"xuezi":{"2026-02":{"gmv":333076.0,"sales":214419.0,"income":189751.33,"rr":0.3562,"cross":true},"2026-03":{"gmv":737835.0,"sales":400460.0,"income":354389.38,"rr":0.4572,"cross":true},"2026-04":{"gmv":763280.0,"sales":496752.0,"income":439603.54,"rr":0.3492,"cross":false},"2026-05":{"gmv":1584780.0,"sales":1195722.0,"income":1058161.06,"rr":0.2455,"cross":false},"2026-06":{"gmv":754796.0,"sales":650002.0,"income":575223.01,"rr":0.1388,"cross":false},"2026-07":{"gmv":515762.21,"sales":341804.68,"income":302482.02,"rr":0.3373,"cross":false},"2026-08":{"gmv":1076156.0,"sales":873696.0,"income":773182.3,"rr":0.1881,"cross":false},"2026-09":{"gmv":393831.22,"sales":232521.89,"income":205771.58,"rr":0.4096,"cross":false},"2026-10":{"gmv":514080.0,"sales":357637.0,"income":316492.92,"rr":0.3043,"cross":false},"2026-11":{"gmv":320918.0,"sales":213927.0,"income":189315.93,"rr":0.3334,"cross":false}},"xiaoyan":{"2026-02":{"gmv":293395.0,"sales":194130.0,"income":171796.46,"rr":0.3383,"cross":true},"2026-04":{"gmv":257553.0,"sales":153166.0,"income":135545.13,"rr":0.4053,"cross":true},"2026-05":{"gmv":999890.0,"sales":676038.0,"income":598263.72,"rr":0.3239,"cross":true},"2026-06":{"gmv":567066.0,"sales":506878.0,"income":448564.6,"rr":0.1061,"cross":true},"2026-07":{"gmv":337286.49,"sales":263618.84,"income":233291.01,"rr":0.2184,"cross":true},"2026-08":{"gmv":748894.0,"sales":525874.0,"income":465375.22,"rr":0.2978,"cross":true},"2026-09":{"gmv":380378.08,"sales":245246.12,"income":217031.96,"rr":0.3553,"cross":false},"2026-10":{"gmv":494573.0,"sales":354461.0,"income":313682.3,"rr":0.2833,"cross":false},"2026-11":{"gmv":290566.0,"sales":217263.0,"income":192268.14,"rr":0.2523,"cross":false}},"tengteng":{"2026-04":{"gmv":120174.0,"sales":76782.0,"income":67948.67,"rr":0.3611,"cross":true},"2026-05":{"gmv":774648.0,"sales":589016.0,"income":521253.1,"rr":0.2396,"cross":true},"2026-06":{"gmv":437512.0,"sales":330719.0,"income":292671.68,"rr":0.2441,"cross":false},"2026-07":{"gmv":491003.67,"sales":313415.67,"income":277359.0,"rr":0.3617,"cross":false},"2026-08":{"gmv":1123235.0,"sales":875578.0,"income":774847.79,"rr":0.2205,"cross":false},"2026-09":{"gmv":243868.19,"sales":147238.39,"income":130299.46,"rr":0.3962,"cross":false},"2026-10":{"gmv":450401.0,"sales":317149.0,"income":280662.83,"rr":0.2959,"cross":true},"2026-11":{"gmv":269057.0,"sales":179396.0,"income":158757.52,"rr":0.3332,"cross":false}},"jiayi":{"2026-04":{"gmv":131195.0,"sales":95862.0,"income":84833.63,"rr":0.2693,"cross":true},"2026-05":{"gmv":394307.0,"sales":318912.0,"income":282223.01,"rr":0.1912,"cross":true}}},"controllers":{"hejunying":{"2026-01":{"gmv":1611708.0,"sales":966293.0,"income":855126.55,"folded_income":427563.27,"rr":0.4005},"2026-02":{"gmv":1771142.0,"sales":1317216.0,"income":1165677.88,"folded_income":582838.94,"rr":0.2563},"2026-03":{"gmv":1741070.0,"sales":1194034.0,"income":1056667.26,"folded_income":528333.63,"rr":0.3142},"2026-04":{"gmv":1481291.0,"sales":896680.0,"income":793522.12,"folded_income":396761.06,"rr":0.3947},"2026-05":{"gmv":3648089.0,"sales":2587968.0,"income":2290237.17,"folded_income":1145118.58,"rr":0.2906},"2026-06":{"gmv":1564165.0,"sales":1250182.0,"income":1106355.75,"folded_income":553177.88,"rr":0.2007},"2026-07":{"gmv":1111094.0,"sales":723443.53,"income":640215.51,"folded_income":320107.76,"rr":0.3489},"2026-08":{"gmv":2834377.0,"sales":2195003.0,"income":1942480.53,"folded_income":971240.27,"rr":0.2256},"2026-09":{"gmv":869754.98,"sales":529720.34,"income":468779.06,"folded_income":234389.53,"rr":0.391},"2026-10":{"gmv":1101534.0,"sales":754901.0,"income":668053.98,"folded_income":334026.99,"rr":0.3147},"2026-11":{"gmv":726312.0,"sales":484493.0,"income":428754.87,"folded_income":214377.43,"rr":0.3329}},"chenmengjia":{"2026-01":{"gmv":1668853.0,"sales":836930.0,"income":740646.02,"folded_income":370323.01,"rr":0.4985},"2026-02":{"gmv":1675386.0,"sales":1225568.0,"income":1084573.45,"folded_income":542286.73,"rr":0.2685},"2026-03":{"gmv":1615835.0,"sales":962407.0,"income":851687.61,"folded_income":425843.81,"rr":0.4044},"2026-04":{"gmv":1441122.0,"sales":913417.0,"income":808333.63,"folded_income":404166.81,"rr":0.3662},"2026-05":{"gmv":3535288.0,"sales":2545342.0,"income":2252515.04,"folded_income":1126257.52,"rr":0.28},"2026-06":{"gmv":1654677.0,"sales":1311677.0,"income":1160776.11,"folded_income":580388.05,"rr":0.2073},"2026-07":{"gmv":1116943.53,"sales":707653.88,"income":626242.37,"folded_income":313121.19,"rr":0.3664},"2026-08":{"gmv":2354645.0,"sales":1833300.0,"income":1622389.38,"folded_income":811194.69,"rr":0.2214},"2026-09":{"gmv":1069193.35,"sales":654761.15,"income":579434.65,"folded_income":289717.32,"rr":0.3876},"2026-10":{"gmv":1192145.0,"sales":865540.0,"income":765964.6,"folded_income":382982.3,"rr":0.274},"2026-11":{"gmv":616507.0,"sales":422629.0,"income":374007.96,"folded_income":187003.98,"rr":0.3145}},"liuqian":{"2026-08":{"gmv":67073.0,"sales":33946.0,"income":30040.71,"folded_income":15020.35,"rr":0.4939},"2026-09":{"gmv":62007.6,"sales":44998.6,"income":39821.77,"folded_income":19910.88,"rr":0.2743},"2026-10":{"gmv":173700.0,"sales":111089.0,"income":98308.85,"folded_income":49154.42,"rr":0.3605}}}}},
 "slot_table":["8:00-12:00","12:00-16:00","16:00-20:00","20:00-24:00","19:30-23:30","16:00-19:00","19:30-24:30","18:00-24:00","11:00-17:00","19:00-23:00","20:00-0:30","16:00-18:00","18:00-20:00","16:00-18:40","20:00-24:30","20:00-23:00","6:00-10:00","10:00-14:20","16:10-21:00","21:00-2:00","10:00-14:00","14:00-18:00","18:00-21:00","18:00-22:00","22:00-2:00","22:00-2:40","8:00-11:30","11:30-16:00","8:00-9:00","12:00-14:00","14:00-16:00","16:30-21:00","21:00-1:00","9:00-12:00","6:00-10:35","10:35-15:15","15:15-19:55","16:00-20:30","20:30-24:00","16:00-19:30","19:30-24:00"],
 "shifts_compact":[
 [1,1,6,0,4.0,20476.0,12,1,2533,19,72,0.0284,6150.0],[1,1,0,1,4.0,18106.0,11,1,2894,36,68,0.0258,7929.0],[1,1,5,2,4.0,16489.0,11,1,2878,35,70,0.027,7345.0],[1,1,1,3,4.0,10924.0,6,1,1785,29,71,0.0268,6357.0],[1,2,5,0,4.0,18901.0,8,1,1959,15,48,0.0238,3098.0],[1,2,6,1,4.0,19787.0,13,1],[1,2,0,3,4.0,14239.0,8,1],[1,3,1,0,4.0,13190.0,9,1],[1,3,5,1,4.0,12151.0,9,1],[1,3,0,2,4.0,6765.0,3,1],[1,3,6,3,4.0,27860.0,16,1],[1,4,0,0,4.0,7554.0,5,1,1421,15,68,0.035,3007.0],[1,4,1,1,4.0,8845.0,5,1,1762,9,75,0.0261,2508.0],[1,4,5,3,4.0,7335.0,3,1],[1,5,0,0,4.0,12642.0,7,1,1937,9,75,0.0382,null],[1,5,5,1,4.0,27792.0,17,1],[1,5,1,4,4.0,11192.0,8,1],[1,6,5,0,4.0,10393.0,7,1,1242,4,69,0.0282,2257.0],[1,6,6,1,4.0,10432.0,9,1,1406,7,71,0.0343,3491.0],[1,6,1,2,4.0,14940.0,9,1],[1,6,0,3,4.0,25715.0,15,1],[1,7,5,0,4.0,12541.0,7,1,1422,11,71,0.0302,4377.0],[1,7,1,1,4.0,19787.0,13,1,1337,11,84,0.0272,3471.0],[1,7,6,3,4.0,20237.0,14,1],[1,8,1,0,4.0,6645.0,4,1,1417,10,69,0.0351,2024.0],[1,8,6,1,4.0,7044.0,5,1,1377,10,77,0.0328,3424.0],[1,8,5,3,4.0,16427.0,11,1],[1,9,5,1,4.0,18687.0,12,1,1573,5,57,0.0206,2315.0],[1,9,6,2,4.0,19068.0,12,1],[1,9,0,3,4.0,18637.0,13,1],[1,10,6,0,4.0,17609.0,9,1,1560,17,68,0.0276,5293.0],[1,10,1,1,4.0,21224.0,14,1,1675,12,69,0.0266,5164.0],[1,10,0,3,4.0,24265.0,14,1],[1,11,1,0,4.0,19876.0,11,1,1212,11,84,0.0347,3609.0],[1,11,0,1,4.0,10023.0,8,1,1460,14,70,0.0318,4265.0],[1,11,6,2,4.0,16931.0,9,1],[1,11,5,3,4.0,33293.0,17,1],[1,12,5,1,4.0,20256.0,15,1],[1,12,0,3,4.0,16988.0,12,1],[1,13,6,1,4.0,51021.0,29,1,2147,24,61,0.0279,4960.0],[1,13,0,2,4.0,15458.0,12,1],[1,13,1,3,4.0,33997.0,22,1],[1,14,6,0,4.0,18788.0,12,1,1661,9,62,0.0217,3755.0],[1,14,0,1,4.0,31621.0,19,1],[1,14,1,5,3.0,20476.0,12,1],[1,15,0,0,4.0,31816.0,17,1,1574,18,71,0.0273,4164.0],[1,15,1,1,4.0,12192.0,8,1],[1,15,5,2,4.0,25033.0,16,1],[1,15,6,3,4.0,39850.0,27,1],[1,16,5,0,4.0,67807.0,45,1,1438,7,69,0.038,3821.0],[1,16,0,1,4.0,72881.0,45,1,5305,35,59,0.0239,11574.0],[1,16,6,2,4.0,31258.0,18,1],[1,16,1,3,4.0,35344.0,22,1],[1,17,6,0,4.0,54625.0,32,1,3210,23,53,0.028,9113.0],[1,17,1,1,4.0,53042.0,32,1],[1,17,5,3,4.0,55149.0,35,1],[1,18,1,0,4.0,39331.0,27,1],[1,18,5,1,4.0,38672.0,23,1],[1,18,0,2,4.0,50474.0,29,1],[1,18,6,3,4.0,92458.0,56,1],[1,19,5,0,4.0,37448.0,26,1,2019,13,64,0.0271,4719.0],[1,19,0,1,4.0,87245.0,55,1,3563,16,65,0.0211,6021.0],[1,20,6,0,4.0,81245.0,55,1,5650,66,52,0.0186,13450.0],[1,20,0,1,4.0,104313.0,66,3,null,null,null,null,-13450.0],[1,20,1,6,5.0,69134.0,43,1],[1,21,0,0,4.0,38937.0,26,1,2757,30,64,0.0221,8122.0],[1,21,6,1,4.0,38348.0,26,1,5618,18,62,0.0237,7382.0],[1,21,1,2,4.0,30670.0,20,1],[1,21,5,3,4.0,49488.0,34,1],[1,22,1,0,4.0,46114.0,29,1,2170,21,75,0.0309,6494.0],[1,22,0,1,4.0,24011.0,16,1,1786,9,75,0.0314,3681.0],[1,22,5,2,4.0,14972.0,9,1],[1,22,6,3,4.0,46509.0,31,1],[1,23,0,0,4.0,36195.0,20,1,2831,27,66,0.0244,7555.0],[1,23,5,1,4.0,37123.0,23,1,3001,19,119,0.0225,4082.0],[1,23,6,2,4.0,45194.0,27,1],[1,23,1,3,4.0,32525.0,21,1],[1,24,6,0,4.0,53636.0,32,1],[1,24,1,1,4.0,36326.0,22,1],[1,24,0,3,4.0,57184.0,33,1],[1,25,1,0,4.0,61405.0,39,1],[1,25,6,1,4.0,46296.0,31,1],[1,25,5,7,6.0,93471.0,65,1,7308,54,42,0.0222,12134.0],[1,26,5,8,6.0,73338.0,46,1],[1,26,0,3,4.0,44883.0,29,1,4102,35,54,0.0227,6498.0],[1,27,5,0,4.0,19554.0,13,1],[1,27,1,1,4.0,39083.0,25,1],[1,27,0,2,4.0,26104.0,14,1,4059,41,60,0.0363,2024.0],[1,27,6,3,4.0,91058.0,59,1],[1,28,1,0,4.0,38543.0,25,1],[1,28,0,1,4.0,24136.0,17,1],[1,28,6,2,4.0,52980.0,34,1,1932,18,68,0.0279,4177.0],[1,28,5,3,4.0,84202.0,53,1,3708,30,62,0.0259,10084.0],[1,29,6,0,4.0,42458.0,24,1],[1,29,5,1,4.0,42127.0,30,1],[1,29,0,3,4.0,62575.0,40,1],[1,30,5,0,4.0,58450.0,41,1],[1,30,6,1,4.0,58507.0,38,1],[1,30,1,3,4.0,70007.0,48,1],[1,31,1,1,4.0,75466.0,43,1],[1,31,5,2,4.0,26282.0,18,1,2216,12,63,0.0232,null],[1,31,6,3,4.0,40050.0,25,1],
@@ -503,6 +506,7 @@ rosterScope: "all",  // "all" | "active"
 scope: "reconciled", // "reconciled" | "all"
 tab: "overview",
 targetLens: "gmv",   // "gmv" | "inc"
+profileLens: "gmv",  // "gmv" | "sales" | "inc"
 rankMetric: "gmv",
 trendMode: "team",
 focusStreamer: null,
@@ -521,7 +525,9 @@ mobileFiltersOpen: false
 };
 const METRICS_META = [
 { key: "gmv", label: "成交金额", fmt: v => fmtCurrencyAuto(v) },
-{ key: "estIncome", label: "估净收入", fmt: v => fmtCurrencyAuto(v) },
+{ key: "actualSales", label: "实际销售(实销)", fmt: v => fmtCurrencyAuto(v) },
+{ key: "actualIncome", label: "实际净收入", fmt: v => fmtCurrencyAuto(v) },
+{ key: "actualRr", label: "实际退货率", fmt: v => v == null ? "未月结" : (v * 100).toFixed(1) + "%" },
 { key: "orders", label: "成交单量", fmt: v => `${fmtInt(v)} 单` },
 { key: "validRoi", label: "有效整体ROI", fmt: v => v == null ? "—" : v.toFixed(2) },
 { key: "avgGmv", label: "场均GMV", fmt: v => fmtCurrency(v) },
@@ -594,6 +600,117 @@ function getMonthReturnRate(yearStr, monthKey) {
 const yObj = DATA.targets && DATA.targets[yearStr];
 const mObj = yObj && yObj.months && yObj.months[monthKey];
 return mObj && mObj.rr != null ? mObj.rr : 0.5;
+}
+function getSettledMonths(yearStr) {
+const y = DATA.settlement && DATA.settlement[yearStr];
+return (y && Array.isArray(y.settled_months)) ? y.settled_months : [];
+}
+function getStreamerMonthSettlement(yearStr, monthKey, sid) {
+const y = DATA.settlement && DATA.settlement[yearStr];
+return (y && y.streamers && y.streamers[sid] && y.streamers[sid][monthKey]) || null;
+}
+function getControllerMonthSettlement(yearStr, monthKey, cid) {
+const y = DATA.settlement && DATA.settlement[yearStr];
+return (y && y.controllers && y.controllers[cid] && y.controllers[cid][monthKey]) || null;
+}
+function computeStreamerPeriodPerf(yearStr, monthFilter, sid, shiftsForStreamer) {
+const taxDiv = (DATA.targets && DATA.targets.tax_divisor) || 1.13;
+const settledList = getSettledMonths(yearStr);
+const settledSet = new Set(settledList);
+const recShifts = (shiftsForStreamer || []).filter(s => s.rec);
+let settledGmv = 0, settledSales = 0, settledIncome = 0, settledMonthsCount = 0;
+let estSales = 0, estIncome = 0, hasCrossStore = false, hasEstimated = false;
+if (monthFilter === "all") {
+settledList.forEach(mk => {
+const stMo = getStreamerMonthSettlement(yearStr, mk, sid);
+if (stMo) {
+settledGmv += stMo.gmv || 0;
+settledSales += stMo.sales || 0;
+settledIncome += stMo.income || 0;
+settledMonthsCount += 1;
+if (stMo.cross) hasCrossStore = true;
+}
+});
+recShifts.forEach(s => {
+if (!settledSet.has(s.m)) {
+const rr = getMonthReturnRate(yearStr, s.m);
+const g = s.gmv || 0;
+estSales += g * (1 - rr);
+estIncome += g * (1 - rr) / taxDiv;
+hasEstimated = true;
+}
+});
+} else {
+if (settledSet.has(monthFilter)) {
+const stMo = getStreamerMonthSettlement(yearStr, monthFilter, sid);
+if (stMo) {
+settledGmv = stMo.gmv || 0;
+settledSales = stMo.sales || 0;
+settledIncome = stMo.income || 0;
+settledMonthsCount = 1;
+if (stMo.cross) hasCrossStore = true;
+}
+} else {
+recShifts.forEach(s => {
+const rr = getMonthReturnRate(yearStr, s.m);
+const g = s.gmv || 0;
+estSales += g * (1 - rr);
+estIncome += g * (1 - rr) / taxDiv;
+hasEstimated = true;
+});
+}
+}
+const hasSettled = settledMonthsCount > 0;
+const actualSales = settledSales + estSales;
+const actualIncome = settledIncome + estIncome;
+const actualRr = settledGmv > 0 ? (1 - settledSales / settledGmv) : null;
+const statusTag = hasSettled && hasEstimated ? "1–11月实结+12月暂估" : (hasSettled ? "已月结" : "12月暂估");
+return {
+settledGmv, settledSales, settledIncome, settledMonthsCount,
+estSales, estIncome, actualSales, actualIncome, actualRr,
+hasSettled, hasEstimated, hasCrossStore, statusTag
+};
+}
+function computeTeamPeriodPerf(yearStr, monthFilter, visibleIds, shifts) {
+const taxDiv = (DATA.targets && DATA.targets.tax_divisor) || 1.13;
+const settledList = getSettledMonths(yearStr);
+const settledSet = new Set(settledList);
+const recShifts = (shifts || []).filter(s => s.rec);
+let settledGmv = 0, settledSales = 0, settledIncome = 0;
+let estSales = 0, estIncome = 0, hasCrossStore = false, hasEstimated = false;
+const seenSettledMonths = new Set();
+const targetMonths = monthFilter === "all" ? settledList : (settledSet.has(monthFilter) ? [monthFilter] : []);
+targetMonths.forEach(mk => {
+visibleIds.forEach(sid => {
+const stMo = getStreamerMonthSettlement(yearStr, mk, sid);
+if (stMo) {
+settledGmv += stMo.gmv || 0;
+settledSales += stMo.sales || 0;
+settledIncome += stMo.income || 0;
+seenSettledMonths.add(mk);
+if (stMo.cross) hasCrossStore = true;
+}
+});
+});
+recShifts.forEach(s => {
+if (monthFilter === "all" ? !settledSet.has(s.m) : !settledSet.has(monthFilter)) {
+const rr = getMonthReturnRate(yearStr, s.m);
+const g = s.gmv || 0;
+estSales += g * (1 - rr);
+estIncome += g * (1 - rr) / taxDiv;
+hasEstimated = true;
+}
+});
+const hasSettled = seenSettledMonths.size > 0;
+const actualSales = settledSales + estSales;
+const actualIncome = settledIncome + estIncome;
+const actualRr = settledGmv > 0 ? (1 - settledSales / settledGmv) : null;
+const statusTag = hasSettled && hasEstimated ? "1–11月实结+12月暂估" : (hasSettled ? "已月结" : "12月暂估");
+return {
+settledGmv, settledSales, settledIncome, settledMonthsCount: seenSettledMonths.size,
+estSales, estIncome, actualSales, actualIncome, actualRr,
+hasSettled, hasEstimated, hasCrossStore, statusTag
+};
 }
 function getPeriodTarget(yearStr, monthKey) {
 const yObj = DATA.targets && DATA.targets[yearStr];
@@ -822,8 +939,9 @@ return getVisibleStreamers()
 .map(st => {
 const list = scoped.filter(s => s.s === st.id);
 const agg = aggregateShifts(list);
+const perf = computeStreamerPeriodPerf(STATE.year, STATE.month, st.id, list);
 const gmvWan = agg.gmv / 10000;
-const incWan = agg.estIncome / 10000;
+const incWan = perf.actualIncome / 10000;
 const gmvTier = periodTgt ? getGmvTierInfo(gmvWan, periodTgt.ind_gmv) : null;
 const incTier = periodTgt ? getGmvTierInfo(incWan, periodTgt.ind_inc) : null;
 const proTgt = getProratedIndTarget(STATE.year, agg.activeMonths);
@@ -833,6 +951,19 @@ const ot = otMap[st.id] || null;
 return {
 id: st.id, short_name: st.short_name, full_name: st.full_name,
 color_var: st.color_var, active: st.active !== false, ...agg,
+actualSales: perf.actualSales,
+actualIncome: perf.actualIncome,
+actualRr: perf.actualRr,
+settledGmv: perf.settledGmv,
+settledSales: perf.settledSales,
+settledIncome: perf.settledIncome,
+settledMonthsCount: perf.settledMonthsCount,
+estSales: perf.estSales,
+estIncomePerf: perf.estIncome,
+hasSettled: perf.hasSettled,
+hasEstimated: perf.hasEstimated,
+hasCrossStore: perf.hasCrossStore,
+perfStatusTag: perf.statusTag,
 gmvTargetWan: periodTgt ? periodTgt.ind_gmv.B : null,
 indGmvThresholds: periodTgt ? periodTgt.ind_gmv : null,
 incTargetWan: periodTgt ? periodTgt.ind_inc.B : null,
@@ -893,7 +1024,7 @@ const sorted = [...validItems].sort((a, b) => (b[meta.key] || 0) - (a[meta.key] 
 if (!sorted.length) return `<div class="text-xs text-[var(--muted-foreground)] py-10 text-center">当前筛选下暂无数据</div>`;
 const periodTgt = getPeriodTarget(STATE.year, STATE.month);
 const isGmvTarget = meta.key === "gmv" && periodTgt && periodTgt.ind_gmv && periodTgt.ind_gmv.B > 0;
-const isIncTarget = meta.key === "estIncome" && periodTgt && periodTgt.ind_inc && periodTgt.ind_inc.B > 0;
+const isIncTarget = meta.key === "actualIncome" && periodTgt && periodTgt.ind_inc && periodTgt.ind_inc.B > 0;
 const hasTargetRefs = isGmvTarget || isIncTarget;
 const indThresholds = isGmvTarget ? periodTgt.ind_gmv : (isIncTarget ? periodTgt.ind_inc : null);
 const bRefYuan = indThresholds ? indThresholds.B * 10000 : 0;
@@ -913,6 +1044,7 @@ const v = (maxVal / 4) * i;
 const x = mL + (v / maxVal) * cW;
 let lbl = "";
 if (meta.key === "fanRate" || meta.key === "interactRate") lbl = (v * 100).toFixed(1) + "%";
+else if (meta.key === "actualRr") lbl = (v * 100).toFixed(0) + "%";
 else if (meta.key === "watchSec") lbl = Math.round(v) + "s";
 else if (meta.key === "validRoi") lbl = v.toFixed(1);
 else if (v >= 10000) lbl = (v / 10000).toFixed(v >= 1000000 ? 0 : 1) + "万";
@@ -950,7 +1082,9 @@ const tgtLine = isGmvTarget && item.gmvTargetWan > 0
 : (isIncTarget && item.incTargetWan > 0
 ? `<br/>个人B收入目标: ${fmtWanVal(item.incTargetWan)}（达成 <b>${item.incTargetPct.toFixed(1)}%</b>）`
 : "");
-const tip = `<strong>${esc(item.short_name)}${tag}</strong><br/>${esc(meta.label)}: <b>${esc(meta.fmt(item[meta.key]))}</b><br/>成交额: ${fmtCurrency(item.gmv)} · ${fmtInt(item.orders)} 单<br/>估净收入: ${fmtCurrency(item.estIncome)}${tgtLine}<br/>已录场次: ${item.recShifts} 场`;
+const rrLine = item.actualRr != null ? ` · 退货率 ${(item.actualRr * 100).toFixed(1)}%` : " · 未月结";
+const crossLine = item.hasCrossStore ? `<br/><span style='color:var(--warning)'>注：含部分跨店合并核算月份</span>` : "";
+const tip = `<strong>${esc(item.short_name)}${tag}</strong><br/>${esc(meta.label)}: <b>${esc(meta.fmt(item[meta.key]))}</b><br/>成交额: ${fmtCurrency(item.gmv)} · ${fmtInt(item.orders)} 单<br/>实销: ${fmtCurrency(item.actualSales)}${rrLine}<br/>实际净收入: ${fmtCurrency(item.actualIncome)}（${esc(item.perfStatusTag)}）${tgtLine}${crossLine}<br/>已录场次: ${item.recShifts} 场`;
 return `
 <g class="cursor-pointer" data-open-streamer="${item.id}" data-tip="${esc(tip)}">
 <text x="${mL - 10}" y="${yc + 4}" text-anchor="end" class="svg-label-strong">${esc(item.short_name)}</text>
@@ -1070,10 +1204,11 @@ const keys = isMonthly
 : [...new Set(shifts.map(keyFn))].sort();
 if (!keys.length) return `<div class="text-xs text-[var(--muted-foreground)] py-10 text-center">暂无趋势数据</div>`;
 const taxDiv = (DATA.targets && DATA.targets.tax_divisor) || 1.13;
+const settledSet = new Set(getSettledMonths("2026"));
 const buckets = {};
 keys.forEach(k => {
-buckets[k] = { gmv: 0, estIncome: 0, orders: 0, hasRec: false, pending: 0, viewers: 0, byS: {} };
-visibleS.forEach(st => { buckets[k].byS[st.id] = { gmv: 0, estIncome: 0, orders: 0, hasRec: false }; });
+buckets[k] = { gmv: 0, estIncome: 0, sales: 0, actualIncome: 0, settledGmv: 0, settledSales: 0, actualRr: null, isSettled: false, orders: 0, hasRec: false, pending: 0, viewers: 0, byS: {} };
+visibleS.forEach(st => { buckets[k].byS[st.id] = { gmv: 0, estIncome: 0, sales: 0, actualIncome: 0, actualRr: null, isSettled: false, cross: false, orders: 0, hasRec: false }; });
 });
 shifts.forEach(s => {
 const b = buckets[keyFn(s)];
@@ -1081,7 +1216,8 @@ if (!b) return;
 if (s.vw != null) b.viewers += s.vw;
 if (s.rec) {
 const gmvVal = s.gmv || 0;
-const incVal = gmvVal * (1 - getMonthReturnRate(String(s.y), s.m)) / taxDiv;
+const rr = getMonthReturnRate(String(s.y), s.m);
+const incVal = gmvVal * (1 - rr) / taxDiv;
 b.hasRec = true;
 b.gmv += gmvVal;
 b.estIncome += incVal;
@@ -1096,6 +1232,59 @@ b.byS[s.s].orders += s.ord || 0;
 b.pending += 1;
 }
 });
+if (isMonthly) {
+keys.forEach(k => {
+const b = buckets[k];
+if (settledSet.has(k)) {
+let sg = 0, ss = 0, si = 0, cnt = 0;
+visibleS.forEach(st => {
+const stMo = getStreamerMonthSettlement("2026", k, st.id);
+if (stMo) {
+sg += stMo.gmv || 0;
+ss += stMo.sales || 0;
+si += stMo.income || 0;
+cnt += 1;
+const cell = b.byS[st.id];
+cell.sales = stMo.sales || 0;
+cell.actualIncome = stMo.income || 0;
+cell.actualRr = stMo.rr;
+cell.isSettled = true;
+cell.cross = !!stMo.cross;
+}
+});
+if (cnt > 0) {
+b.isSettled = true;
+b.settledGmv = sg;
+b.settledSales = ss;
+b.sales = ss;
+b.actualIncome = si;
+b.actualRr = sg > 0 ? (1 - ss / sg) : null;
+}
+} else {
+const rr = getMonthReturnRate("2026", k);
+b.sales = b.gmv * (1 - rr);
+b.actualIncome = b.estIncome;
+visibleS.forEach(st => {
+const cell = b.byS[st.id];
+cell.sales = cell.gmv * (1 - rr);
+cell.actualIncome = cell.estIncome;
+});
+}
+});
+} else {
+keys.forEach(k => {
+const b = buckets[k];
+const moKey = k.slice(0, 7);
+const rr = getMonthReturnRate("2026", moKey);
+b.sales = b.gmv * (1 - rr);
+b.actualIncome = b.estIncome;
+visibleS.forEach(st => {
+const cell = b.byS[st.id];
+cell.sales = cell.gmv * (1 - rr);
+cell.actualIncome = cell.estIncome;
+});
+});
+}
 const W = 980, H = 274;
 const mL = 64, mR = 56, mT = 24, mB = 34;
 const cW = W - mL - mR, cH = H - mT - mB;
@@ -1129,8 +1318,9 @@ const mIncB = showTargetLine ? DATA.targets["2026"].months[k]?.team_inc?.B : nul
 if (b.hasRec) {
 const bh = Math.max(2, (b.gmv / maxGmv) * cH);
 const tgtTip = mTgtB ? `<br/>团队B目标: ${fmtWanVal(mTgtB)}（达成 <b>${((b.gmv / 10000 / mTgtB) * 100).toFixed(1)}%</b>）` : "";
-const incTgtTip = mIncB ? `<br/>团队B净收入目标: ${fmtWanVal(mIncB)}（达成 <b>${((b.estIncome / 10000 / mIncB) * 100).toFixed(1)}%</b>）` : "";
-const tip = `<strong>${esc(isMonthly ? `2026年${labelFn(k)}` : k)}</strong><br/>成交额: <b>${fmtCurrency(b.gmv)}</b><br/>估净收入: <b>${fmtCurrency(b.estIncome)}</b><br/>成交单量: ${fmtInt(b.orders)} 单${tgtTip}${incTgtTip}${b.pending ? `<br/>待补录: ${b.pending} 场` : ""}${isMonthly ? "<br/><span style='color:var(--link)'>点击柱条下钻至该月</span>" : ""}`;
+const incTgtTip = mIncB ? `<br/>团队B净收入目标: ${fmtWanVal(mIncB)}（达成 <b>${((b.actualIncome / 10000 / mIncB) * 100).toFixed(1)}%</b>）` : "";
+const settleTip = isMonthly ? (b.isSettled ? `<br/>月结实销: <b>${fmtCurrency(b.sales)}</b> · 退货率 <b>${b.actualRr != null ? (b.actualRr * 100).toFixed(1) + "%" : "—"}</b><br/>实际净收入: <b>${fmtCurrency(b.actualIncome)}</b>（已月结）` : `<br/>估实销: ${fmtCurrency(b.sales)} · 估净收入: <b>${fmtCurrency(b.actualIncome)}</b>（暂估）`) : `<br/>估净收入: <b>${fmtCurrency(b.actualIncome)}</b>`;
+const tip = `<strong>${esc(isMonthly ? `2026年${labelFn(k)}` : k)}</strong><br/>成交额: <b>${fmtCurrency(b.gmv)}</b>${settleTip}<br/>成交单量: ${fmtInt(b.orders)} 单${tgtTip}${incTgtTip}${b.pending ? `<br/>待补录: ${b.pending} 场` : ""}${isMonthly ? "<br/><span style='color:var(--link)'>点击柱条下钻至该月</span>" : ""}`;
 bars += `<rect x="${cx - bw / 2}" y="${syG(b.gmv)}" width="${bw}" height="${bh}" rx="4" fill="var(--chart-1)" opacity="0.88" class="cursor-pointer" ${clickAttr} data-tip="${esc(tip)}" />`;
 if (isMonthly) {
 bars += `<text x="${cx}" y="${Math.max(14, syG(b.gmv) - 6)}" text-anchor="middle" class="svg-label tabular-nums">${(b.gmv / 10000).toFixed(0)}w</text>`;
@@ -1144,7 +1334,7 @@ bars += `<rect x="${cx - bw / 2}" y="${mT + cH - 16}" width="${bw}" height="16" 
 if (showTargetLine && mTgtB != null) {
 const ty = syG(mTgtB * 10000);
 tgtPts.push(`${cx},${ty}`);
-const incLine = mIncB != null ? `<br/>团队B净收入目标: <b>${fmtWanVal(mIncB)}</b><br/>估净收入: ${fmtWan(b.estIncome)}（${((b.estIncome / 10000 / mIncB) * 100).toFixed(1)}%）` : "";
+const incLine = mIncB != null ? `<br/>团队B净收入目标: <b>${fmtWanVal(mIncB)}</b><br/>${b.isSettled ? "实际净收入" : "估净收入"}: ${fmtWan(b.actualIncome)}（${((b.actualIncome / 10000 / mIncB) * 100).toFixed(1)}%）` : "";
 const tTip = `<strong>2026年${labelFn(k)} · 团队B目标</strong><br/>GMV目标: <b>${fmtWanVal(mTgtB)}</b><br/>实际: ${fmtWan(b.gmv)}（${((b.gmv / 10000 / mTgtB) * 100).toFixed(1)}%）${incLine}`;
 tgtDots.push(`<circle cx="${cx}" cy="${ty}" r="3.2" fill="var(--card)" stroke="var(--warning)" stroke-width="2" class="cursor-pointer" ${clickAttr} data-tip="${esc(tTip)}" />`);
 }
@@ -1187,7 +1377,10 @@ const cell = buckets[k].byS[st.id];
 if (cell.hasRec) {
 const x = sx(idx), y = sy(cell.gmv);
 cur.push(`${x},${y}`);
-const tip = `<strong>${esc(st.short_name)} · ${esc(isMonthly ? labelFn(k) : k)}</strong><br/>成交额: <b>${fmtCurrency(cell.gmv)}</b><br/>估净收入: ${fmtCurrency(cell.estIncome)}<br/>单量: ${fmtInt(cell.orders)} 单`;
+const stTipExtra = isMonthly && cell.isSettled
+? `<br/>实销: ${fmtCurrency(cell.sales)} · 退货率 ${cell.actualRr != null ? (cell.actualRr * 100).toFixed(1) + "%" : "—"}<br/>实际净收入: ${fmtCurrency(cell.actualIncome)}${cell.cross ? "（含跨店）" : ""}`
+: `<br/>估净收入: ${fmtCurrency(cell.actualIncome)}`;
+const tip = `<strong>${esc(st.short_name)} · ${esc(isMonthly ? labelFn(k) : k)}</strong><br/>成交额: <b>${fmtCurrency(cell.gmv)}</b>${stTipExtra}<br/>单量: ${fmtInt(cell.orders)} 单`;
 dots += `<circle cx="${x}" cy="${y}" r="${STATE.focusStreamer === st.id ? 4 : 3}" fill="var(${st.color_var})" opacity="${op}" class="cursor-pointer" data-tip="${esc(tip)}" />`;
 } else if (cur.length) { segs.push(cur); cur = []; }
 });
@@ -1394,8 +1587,10 @@ return STATE.sortDir === "asc" ? av - bv : bv - av;
 const monthRecList = DATA.monthly_reconciliation;
 const bestMo = monthRecList.reduce((best, r) => r.rev_gmv > best.rev_gmv ? r : best, monthRecList[0]);
 const fullYearGmv = monthRecList.reduce((a, r) => a + r.rev_gmv, 0);
+const visibleS = getVisibleStreamers();
+const teamPerf = computeTeamPeriodPerf("2026", STATE.month, visibleS.map(s => s.id), scoped);
 const gmvWan = agg.gmv / 10000;
-const incWan = agg.estIncome / 10000;
+const incWan = teamPerf.actualIncome / 10000;
 const showTeamTarget = tgt && STATE.rosterScope === "all";
 const teamTier = showTeamTarget ? getGmvTierInfo(gmvWan, tgt.team_gmv) : null;
 const teamBarPct = showTeamTarget ? Math.min(100, teamTier.pctOfB) : 0;
@@ -1410,13 +1605,23 @@ const card1Sub = showTeamTarget
 : (isAll
 ? `峰值 ${bestMo.label} ${fmtWan(bestMo.rev_gmv)} · 月均 ${fmtWan(agg.gmv / 12)}`
 : `占全年 GMV ${fullYearGmv > 0 ? ((agg.gmv / fullYearGmv) * 100).toFixed(1) : "0.0"}%`);
+const incBreakdown = teamPerf.hasSettled && teamPerf.hasEstimated
+? `1–11月实结 ${fmtWan(teamPerf.settledIncome)} + 12月暂估 ${fmtWan(teamPerf.estIncome)}`
+: (teamPerf.hasSettled ? `已月结 · 单人B ${tgt ? fmtWanVal(tgt.ind_inc.B) : "—"}` : `12月暂估 · 计划退货率 ${tgt && tgt.rr != null ? (tgt.rr * 100).toFixed(0) : 50}%`);
 const card2Tip = showTeamTarget
 ? targetTipLines(`${monthLabel(STATE.month)} · 团队净收入目标（${tgt.hc}编制）`, tgt.team_inc, incWan, "净收入")
-+ `<br/>单人B收入: ${fmtWanVal(tgt.ind_inc.B)} · A ${fmtWanShort(tgt.ind_inc.A)} · S ${fmtWanShort(tgt.ind_inc.S)} · X ${fmtWanShort(tgt.ind_inc.X)}`
++ `<br/>口径：<b>${esc(teamPerf.statusTag)}</b><br/>${esc(incBreakdown)}<br/>单人B收入: ${fmtWanVal(tgt.ind_inc.B)} · A ${fmtWanShort(tgt.ind_inc.A)} · S ${fmtWanShort(tgt.ind_inc.S)} · X ${fmtWanShort(tgt.ind_inc.X)}`
 : "";
-const card2Sub = showTeamTarget
-? `单人 B 收入 ${fmtWanVal(tgt.ind_inc.B)} · ${tgt.rr != null ? `退货率 ${(tgt.rr * 100).toFixed(0)}%` : "扣退货÷1.13"}`
-: `按月退货率扣减÷1.13 · 单人B ${tgt ? fmtWanVal(tgt.ind_inc.B) : "—"}`;
+const card2Sub = incBreakdown;
+const salesBadgeTxt = teamPerf.hasSettled
+? `${isAll ? "实结退货率" : "退货率"} ${(teamPerf.actualRr * 100).toFixed(1)}%`
+: `12月暂估 ${tgt && tgt.rr != null ? (tgt.rr * 100).toFixed(0) : 50}%`;
+const salesSub = teamPerf.hasSettled && teamPerf.hasEstimated
+? `1–11月实结实销 ${fmtWan(teamPerf.settledSales)} + 12月暂估 ${fmtWan(teamPerf.estSales)}`
+: (teamPerf.hasSettled
+? `月结核算GMV ${fmtWan(teamPerf.settledGmv)}${teamPerf.hasCrossStore ? " · 含跨店合并" : ""}`
+: `按计划退货率 ${(getMonthReturnRate("2026", STATE.month) * 100).toFixed(0)}% 暂估，待月结更新`);
+const salesTip = `<strong>${esc(monthLabel(STATE.month))} · 实际销售（实销）</strong><br/>状态：<b>${esc(teamPerf.statusTag)}</b><br/>合计实销: <b>${fmtWan(teamPerf.actualSales)}</b>${teamPerf.hasSettled ? `<br/>月结实销: ${fmtWan(teamPerf.settledSales)}（核算GMV ${fmtWan(teamPerf.settledGmv)}）<br/>实际退货率: <b>${(teamPerf.actualRr * 100).toFixed(1)}%</b>` : ""}${teamPerf.hasEstimated ? `<br/>未月结暂估实销: ${fmtWan(teamPerf.estSales)}` : ""}${teamPerf.hasCrossStore ? "<br/><span style='color:var(--warning)'>注：部分主播在跨店播月度存在合并核算</span>" : ""}`;
 const vioCount = isAll
 ? DATA.anomalies.violations.length
 : DATA.anomalies.violations.filter(v => v.month === STATE.month).length;
@@ -1427,7 +1632,6 @@ active ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "bg-[var(--con
 }">${esc(m.label)}</button>`;
 }).join("");
 const sortArrow = k => STATE.sortKey === k ? (STATE.sortDir === "desc" ? " ↓" : " ↑") : "";
-const visibleS = getVisibleStreamers();
 function isMonthlyLabel() { return isAll ? "月" : "日"; }
 const trendLegend = STATE.trendMode === "team"
 ? `<div class="flex flex-wrap items-center gap-4 text-xs text-[var(--muted-foreground)]">
@@ -1458,22 +1662,25 @@ ${showTeamTarget ? `<div class="h-1.5 rounded-full bg-[var(--content)] overflow-
 </div>
 <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5 ${showTeamTarget ? "cursor-help" : ""}" ${showTeamTarget ? `data-tip="${esc(card2Tip)}"` : ""}>
 <div class="flex flex-wrap items-center justify-between gap-1.5 min-w-0">
-<span class="text-xs text-[var(--muted-foreground)] whitespace-nowrap">${isAll ? "2026 全年净收入目标" : `${esc(monthLabel(STATE.month))} · 净收入目标`}</span>
+<span class="text-xs text-[var(--muted-foreground)] whitespace-nowrap">${isAll ? "2026 实际净收入目标" : `${esc(monthLabel(STATE.month))} · 实际净收入`}</span>
 ${teamIncTier ? gmvTierBadgeHtml(teamIncTier) : ""}
 </div>
-<div class="text-2xl font-semibold tabular-nums flex flex-wrap items-baseline gap-1">${fmtWan(agg.estIncome)}${showTeamTarget ? `<span class="text-xs font-normal text-[var(--muted-foreground)] whitespace-nowrap">/ B ${fmtWanVal(tgt.team_inc.B).replace("¥", "")}</span>` : ""}</div>
+<div class="text-2xl font-semibold tabular-nums flex flex-wrap items-baseline gap-1">${fmtWan(teamPerf.actualIncome)}${showTeamTarget ? `<span class="text-xs font-normal text-[var(--muted-foreground)] whitespace-nowrap">/ B ${fmtWanVal(tgt.team_inc.B).replace("¥", "")}</span>` : ""}</div>
 ${showTeamTarget ? `<div class="h-1.5 rounded-full bg-[var(--content)] overflow-hidden"><div class="h-full rounded-full" style="width:${teamIncBarPct}%; background:var(${tierColorVar(teamIncTier.code)})"></div></div>` : ""}
 <div class="text-xs text-[var(--muted-foreground)] tabular-nums">${esc(card2Sub)}</div>
 </div>
-<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
-<div class="text-xs text-[var(--muted-foreground)]">${isAll ? "全年成交单量 / 场次" : "本月成交单量 / 场次"}</div>
-<div class="text-2xl font-semibold tabular-nums">${fmtInt(agg.orders)} <span class="text-sm font-normal text-[var(--muted-foreground)]">单</span></div>
-<div class="text-xs text-[var(--muted-foreground)] tabular-nums">已录 ${fmtInt(agg.recShifts)} 场 · ${fmtInt(agg.recHours)} 小时${agg.pendingCount ? `（+${agg.pendingCount}待补）` : ""}</div>
+<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5 cursor-help" data-tip="${esc(salesTip)}">
+<div class="flex flex-wrap items-center justify-between gap-1.5 min-w-0">
+<span class="text-xs text-[var(--muted-foreground)] whitespace-nowrap">${isAll ? "实际销售（实销）与退货率" : "本月实销与退货率"}</span>
+<span class="tier-badge whitespace-nowrap" style="background:color-mix(in srgb, var(${teamPerf.hasSettled ? "--chart-1" : "--warning"}) 14%, transparent); color:var(${teamPerf.hasSettled ? "--chart-1" : "--warning"}); border:1px solid color-mix(in srgb, var(${teamPerf.hasSettled ? "--chart-1" : "--warning"}) 32%, transparent);">${esc(salesBadgeTxt)}</span>
+</div>
+<div class="text-2xl font-semibold tabular-nums">${fmtWan(teamPerf.actualSales)}</div>
+<div class="text-xs text-[var(--muted-foreground)] tabular-nums">${esc(salesSub)}</div>
 </div>
 <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
-<div class="text-xs text-[var(--muted-foreground)]">平均客单价 / 小时产出</div>
-<div class="text-2xl font-semibold tabular-nums">${fmtCurrency(agg.aov)}</div>
-<div class="text-xs text-[var(--muted-foreground)] tabular-nums">场均 ${fmtCurrency(agg.avgGmv)} · ${fmtCurrency(agg.gmvPerHour)}/h</div>
+<div class="text-xs text-[var(--muted-foreground)]">${isAll ? "成交单量 / 客单价" : "本月成交单量 / 客单价"}</div>
+<div class="text-2xl font-semibold tabular-nums">${fmtInt(agg.orders)} <span class="text-sm font-normal text-[var(--muted-foreground)]">单</span></div>
+<div class="text-xs text-[var(--muted-foreground)] tabular-nums">已录 ${fmtInt(agg.recShifts)} 场 · 客单价 ${fmtCurrency(agg.aov)} · 场均 ${fmtCurrency(agg.avgGmv)}</div>
 </div>
 <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1.5">
 <div class="flex items-center justify-between gap-2">
@@ -1527,21 +1734,21 @@ ${trendLegend}
 <span class="text-xs text-[var(--muted-foreground)]">点击表头排序 · 同时跟踪 GMV 与净收入目标达成（单量不设目标）</span>
 </div>
 <div class="overflow-x-auto">
-<table class="w-full text-xs sm:text-sm border-collapse min-w-[1160px]">
+<table class="w-full text-xs sm:text-sm border-collapse min-w-[1260px]">
 <thead>
 <tr class="bg-[var(--content)] text-[var(--muted-foreground)] text-xs border-b border-[var(--border)]">
 <th class="text-left font-medium px-3.5 py-2.5">主播</th>
 <th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="recShifts">场次/时长${sortArrow("recShifts")}</th>
 <th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="gmv">成交金额${sortArrow("gmv")}</th>
 <th class="text-left font-medium px-2.5 py-2.5 cursor-pointer" data-sort="gmvTargetPct">GMV B达成${sortArrow("gmvTargetPct")}</th>
-<th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="estIncome">估净收入${sortArrow("estIncome")}</th>
+<th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="actualSales">实销${sortArrow("actualSales")}</th>
+<th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="actualRr">退货率${sortArrow("actualRr")}</th>
+<th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="actualIncome">实际净收入${sortArrow("actualIncome")}</th>
 <th class="text-left font-medium px-2.5 py-2.5 cursor-pointer" data-sort="incTargetPct">收入B达成${sortArrow("incTargetPct")}</th>
 <th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="orders">单量${sortArrow("orders")}</th>
-<th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="avgGmv">场均GMV${sortArrow("avgGmv")}</th>
 <th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="aov">客单价${sortArrow("aov")}</th>
 <th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="validRoi">有效ROI${sortArrow("validRoi")}</th>
 <th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="fanRate">增粉率${sortArrow("fanRate")}</th>
-<th class="text-right font-medium px-2.5 py-2.5 cursor-pointer" data-sort="watchSec">人均看播${sortArrow("watchSec")}</th>
 <th class="text-right font-medium px-3.5 py-2.5">7–11月加班/补贴</th>
 </tr>
 </thead>
@@ -1551,9 +1758,13 @@ const rowTip = r.indGmvThresholds
 ? targetTipLines(`${r.short_name} · ${monthLabel(STATE.month)}个人GMV`, r.indGmvThresholds, r.gmv / 10000, "GMV")
 + (isAll && r.activeMonthsCount < 12 ? `<br/>在播${r.activeMonthsCount}月累计B目标: ${fmtWanVal(r.proratedGmvB)}（${r.proratedPct.toFixed(1)}%）` : "")
 : "";
+const crossNote = r.hasCrossStore ? `<br/><span style='color:var(--warning)'>注：含部分跨店合并核算月份</span>` : "";
+const salesTip = `<strong>${esc(r.short_name)} · ${esc(monthLabel(STATE.month))}实销与退货率</strong><br/>状态：<b>${esc(r.perfStatusTag)}</b><br/>实销合计: <b>${fmtWan(r.actualSales)}</b>${r.hasSettled ? `<br/>月结实销: ${fmtWan(r.settledSales)}（核算GMV ${fmtWan(r.settledGmv)}，退货率 ${(r.actualRr * 100).toFixed(1)}%）` : ""}${r.hasEstimated ? `<br/>12月暂估实销: ${fmtWan(r.estSales)}` : ""}${crossNote}`;
 const incTip = r.indIncThresholds
-? targetTipLines(`${r.short_name} · ${monthLabel(STATE.month)}个人净收入`, r.indIncThresholds, r.estIncome / 10000, "净收入")
+? targetTipLines(`${r.short_name} · ${monthLabel(STATE.month)}个人净收入`, r.indIncThresholds, r.actualIncome / 10000, "净收入")
++ `<br/>状态：<b>${esc(r.perfStatusTag)}</b>${r.hasSettled ? ` · 实结 ${fmtWan(r.settledIncome)}` : ""}${r.hasEstimated ? ` · 暂估 ${fmtWan(r.estIncomePerf)}` : ""}`
 + (isAll && r.activeMonthsCount < 12 ? `<br/>在播${r.activeMonthsCount}月累计B收入目标: ${fmtWanVal(r.proratedIncB)}（${r.proratedIncPct.toFixed(1)}%）` : "")
++ crossNote
 : "";
 return `
 <tr class="row-hover cursor-pointer transition-colors" data-open-streamer="${r.id}">
@@ -1566,25 +1777,30 @@ ${r.active ? `<span class="text-xs text-[var(--muted-foreground)]">${esc(r.full_
 </td>
 <td class="px-2.5 py-3 text-right whitespace-nowrap">${r.recShifts}场<span class="text-[var(--muted-foreground)] text-xs"> / ${r.recHours}h</span></td>
 <td class="px-2.5 py-3 text-right whitespace-nowrap">
-<div class="font-semibold">${fmtCurrency(r.gmv)}</div>
+<div class="font-semibold">${fmtWan(r.gmv)}</div>
 ${r.gmvTargetWan != null ? `<div class="text-xs text-[var(--muted-foreground)]">B ${fmtWanShort(r.gmvTargetWan)}</div>` : ""}
 </td>
 <td class="px-2.5 py-3 whitespace-nowrap" ${rowTip ? `data-tip="${esc(rowTip)}"` : ""}>
 ${r.gmvTier ? `<div>${gmvTierBadgeHtml(r.gmvTier)}${isAll && r.activeMonthsCount < 12 ? `<div class="text-xs text-[var(--muted-foreground)] mt-0.5">在播${r.activeMonthsCount}月 ${r.proratedPct.toFixed(0)}%</div>` : ""}</div>` : "—"}
 </td>
-<td class="px-2.5 py-3 text-right whitespace-nowrap">
-<div class="font-semibold">${fmtCurrency(r.estIncome)}</div>
+<td class="px-2.5 py-3 text-right whitespace-nowrap cursor-help" data-tip="${esc(salesTip)}">
+<div class="font-semibold">${fmtWan(r.actualSales)}</div>
+<div class="text-xs text-[var(--muted-foreground)]">${r.hasSettled ? (r.hasEstimated ? "含12月估" : "已月结") : "暂估"}</div>
+</td>
+<td class="px-2.5 py-3 text-right whitespace-nowrap cursor-help" data-tip="${esc(salesTip)}">
+${r.actualRr != null ? `<span class="font-medium" style="color:${r.actualRr >= 0.4 ? "var(--warning)" : "inherit"}">${(r.actualRr * 100).toFixed(1)}%</span>` : `<span class="text-[var(--muted-foreground)]">未月结</span>`}
+</td>
+<td class="px-2.5 py-3 text-right whitespace-nowrap cursor-help" data-tip="${esc(incTip)}">
+<div class="font-semibold">${fmtWan(r.actualIncome)}</div>
 ${r.incTargetWan != null ? `<div class="text-xs text-[var(--muted-foreground)]">B ${fmtWanShort(r.incTargetWan)}</div>` : ""}
 </td>
 <td class="px-2.5 py-3 whitespace-nowrap" ${incTip ? `data-tip="${esc(incTip)}"` : ""}>
 ${r.incTier ? `<div>${gmvTierBadgeHtml(r.incTier)}${isAll && r.activeMonthsCount < 12 ? `<div class="text-xs text-[var(--muted-foreground)] mt-0.5">在播${r.activeMonthsCount}月 ${r.proratedIncPct.toFixed(0)}%</div>` : ""}</div>` : "—"}
 </td>
 <td class="px-2.5 py-3 text-right whitespace-nowrap">${fmtInt(r.orders)} 单</td>
-<td class="px-2.5 py-3 text-right whitespace-nowrap">${fmtCurrency(r.avgGmv)}</td>
 <td class="px-2.5 py-3 text-right whitespace-nowrap">${fmtCurrency(r.aov)}</td>
 <td class="px-2.5 py-3 text-right font-medium whitespace-nowrap" style="color:${(r.validRoi || 0) >= 3.5 ? "var(--success)" : "inherit"}">${r.validRoi != null ? r.validRoi.toFixed(2) : "—"}</td>
 <td class="px-2.5 py-3 text-right whitespace-nowrap">${fmtPct(r.fanRate)}</td>
-<td class="px-2.5 py-3 text-right whitespace-nowrap">${fmtDuration(r.watchSec)}</td>
 <td class="px-3.5 py-3 text-right whitespace-nowrap text-[var(--muted-foreground)]">${r.otHours != null ? `${r.otHours}h / ${r.otSubs}次` : "—"}</td>
 </tr>`;
 }).join("")}
@@ -1597,23 +1813,39 @@ ${r.incTier ? `<div>${gmvTierBadgeHtml(r.incTier)}${isAll && r.activeMonthsCount
 // --- Tab 2: Streamer Profile (2026 & 2027) ---
 function buildProfileMonthlySvg(allYearStShifts, sid, lens) {
 const isInc = lens === "inc";
+const isSales = lens === "sales";
 const taxDiv = (DATA.targets && DATA.targets.tax_divisor) || 1.13;
+const settledSet = new Set(getSettledMonths("2026"));
 const months = Array.from({ length: 12 }, (_, i) => `2026-${String(i + 1).padStart(2, "0")}`);
 const byM = {};
-months.forEach(m => { byM[m] = { gmv: 0, inc: 0, ord: 0, cnt: 0 }; });
+months.forEach(m => { byM[m] = { gmv: 0, sales: 0, inc: 0, rr: null, isSettled: false, cross: false, ord: 0, cnt: 0 }; });
 allYearStShifts.filter(s => s.rec).forEach(s => {
 const gmvVal = s.gmv || 0;
+const rr = getMonthReturnRate("2026", s.m);
 byM[s.m].gmv += gmvVal;
-byM[s.m].inc += gmvVal * (1 - getMonthReturnRate("2026", s.m)) / taxDiv;
+byM[s.m].sales += gmvVal * (1 - rr);
+byM[s.m].inc += gmvVal * (1 - rr) / taxDiv;
 byM[s.m].ord += s.ord || 0;
 byM[s.m].cnt += 1;
 });
-const tgtField = isInc ? "ind_inc" : "ind_gmv";
-const unitLabel = isInc ? "估净收入" : "成交额";
-const indBList = months.map(m => (DATA.targets["2026"]?.months[m]?.[tgtField]?.B || 0) * 10000);
-const maxVal = niceMax(Math.max(...months.map(m => isInc ? byM[m].inc : byM[m].gmv), ...indBList, 10000));
+months.forEach(m => {
+if (settledSet.has(m)) {
+const stMo = getStreamerMonthSettlement("2026", m, sid);
+if (stMo) {
+byM[m].sales = stMo.sales || 0;
+byM[m].inc = stMo.income || 0;
+byM[m].rr = stMo.rr;
+byM[m].isSettled = true;
+byM[m].cross = !!stMo.cross;
+}
+}
+});
+const tgtField = isInc ? "ind_inc" : (isSales ? null : "ind_gmv");
+const unitLabel = isInc ? "实际净收入" : (isSales ? "实际销售(实销)" : "成交额");
+const indBList = tgtField ? months.map(m => (DATA.targets["2026"]?.months[m]?.[tgtField]?.B || 0) * 10000) : [];
+const maxVal = niceMax(Math.max(...months.map(m => isInc ? byM[m].inc : (isSales ? byM[m].sales : byM[m].gmv)), ...indBList, 10000));
 const W = 840, H = 250;
-const mL = 56, mR = 24, mT = 24, mB = 34;
+const mL = 56, mR = 24, mT = 26, mB = 34;
 const cW = W - mL - mR, cH = H - mT - mB;
 const stepX = cW / 12;
 const sy = v => mT + cH - (v / maxVal) * cH;
@@ -1629,19 +1861,21 @@ months.forEach((m, idx) => {
 const b = byM[m];
 const bGmvTgt = DATA.targets["2026"]?.months[m]?.ind_gmv?.B || 0;
 const bIncTgt = DATA.targets["2026"]?.months[m]?.ind_inc?.B || 0;
-const bTgt = isInc ? bIncTgt : bGmvTgt;
-const barVal = isInc ? b.inc : b.gmv;
+const bTgt = isInc ? bIncTgt : (isSales ? 0 : bGmvTgt);
+const barVal = isInc ? b.inc : (isSales ? b.sales : b.gmv);
 const cx = mL + idx * stepX + stepX / 2;
 const bw = Math.min(36, stepX * 0.58);
-if (b.cnt > 0) {
+if (b.cnt > 0 || b.isSettled) {
 const bh = Math.max(2, (barVal / maxVal) * cH);
 const y = mT + cH - bh;
 const gmvPctStr = bGmvTgt > 0 ? `（${((b.gmv / 10000 / bGmvTgt) * 100).toFixed(1)}%）` : "";
 const incPctStr = bIncTgt > 0 ? `（${((b.inc / 10000 / bIncTgt) * 100).toFixed(1)}%）` : "";
-const tip = `<strong>2026年${idx + 1}月</strong><br/>成交额: <b>${fmtCurrency(b.gmv)}</b> / B ${fmtWanVal(bGmvTgt)}${gmvPctStr}<br/>估净收入: <b>${fmtCurrency(b.inc)}</b> / B ${fmtWanVal(bIncTgt)}${incPctStr}<br/>单量: ${fmtInt(b.ord)} 单（${b.cnt}场）<br/><span style='color:var(--link)'>点击柱条查看该月逐场明细</span>`;
+const statusStr = b.isSettled ? `已月结 · 退货率 ${b.rr != null ? (b.rr * 100).toFixed(1) + "%" : "—"}${b.cross ? " · 含跨店" : ""}` : "12月暂估";
+const tip = `<strong>2026年${idx + 1}月（${statusStr}）</strong><br/>成交额: <b>${fmtCurrency(b.gmv)}</b> / B ${fmtWanVal(bGmvTgt)}${gmvPctStr}<br/>实销: <b>${fmtCurrency(b.sales)}</b><br/>${b.isSettled ? "实际净收入" : "估净收入"}: <b>${fmtCurrency(b.inc)}</b> / B ${fmtWanVal(bIncTgt)}${incPctStr}<br/>单量: ${fmtInt(b.ord)} 单（${b.cnt}场）<br/><span style='color:var(--link)'>点击柱条查看该月逐场明细</span>`;
+const barLbl = isSales && b.rr != null ? `${(b.sales / 10000).toFixed(0)}w/${(b.rr * 100).toFixed(0)}%` : `${(barVal / 10000).toFixed(isInc ? 1 : 0)}w`;
 svg += `<g class="cursor-pointer" data-jump-month="${m}" data-tip="${esc(tip)}">
-<rect x="${cx - bw / 2}" y="${y}" width="${bw}" height="${bh}" rx="4" fill="${streamerColor(sid)}" opacity="0.88" />
-<text x="${cx}" y="${Math.max(14, y - 6)}" text-anchor="middle" class="svg-label tabular-nums">${(barVal / 10000).toFixed(isInc ? 1 : 0)}w</text>
+<rect x="${cx - bw / 2}" y="${y}" width="${bw}" height="${bh}" rx="4" fill="${streamerColor(sid)}" opacity="${b.isSettled ? 0.88 : 0.65}" />
+<text x="${cx}" y="${Math.max(14, y - 6)}" text-anchor="middle" class="svg-label tabular-nums">${barLbl}</text>
 </g>`;
 }
 if (bTgt > 0) {
@@ -1857,13 +2091,16 @@ const allYearStShifts = SHIFTS.filter(s => s.s === st.id);
 const periodShifts = STATE.month === "all" ? allYearStShifts : allYearStShifts.filter(s => s.m === STATE.month);
 const scopedShifts = getScopedShifts(periodShifts);
 const agg = aggregateShifts(scopedShifts);
+const perf = computeStreamerPeriodPerf("2026", STATE.month, st.id, scopedShifts);
 const isAll = STATE.month === "all";
 const tgt = getPeriodTarget(STATE.year, STATE.month);
 const gmvWan = agg.gmv / 10000;
-const incWan = agg.estIncome / 10000;
+const incWan = perf.actualIncome / 10000;
 const gmvTier = tgt ? getGmvTierInfo(gmvWan, tgt.ind_gmv) : null;
 const incTier = tgt ? getGmvTierInfo(incWan, tgt.ind_inc) : null;
-const isInc = STATE.targetLens === "inc";
+const pLens = STATE.profileLens;
+const isInc = pLens === "inc";
+const isSales = pLens === "sales";
 const proTgt = getProratedIndTarget(STATE.year, agg.activeMonths);
 const proPct = proTgt.ind_gmv.B > 0 ? (gmvWan / proTgt.ind_gmv.B) * 100 : 0;
 const proIncPct = proTgt.ind_inc.B > 0 ? (incWan / proTgt.ind_inc.B) * 100 : 0;
@@ -1896,7 +2133,9 @@ const gmvTip = tgt
 : "";
 const incTip = tgt
 ? targetTipLines(`${st.short_name} · ${monthLabel(STATE.month)}个人净收入目标`, tgt.ind_inc, incWan, "净收入")
++ `<br/>口径：<b>${esc(perf.statusTag)}</b>${perf.hasSettled ? ` · 实结 ${fmtWan(perf.settledIncome)}` : ""}${perf.hasEstimated ? ` · 暂估 ${fmtWan(perf.estIncome)}` : ""}`
 + (isAll && agg.activeMonths.length < 12 ? `<br/>在播${agg.activeMonths.length}月累计B收入目标: ${fmtWanVal(proTgt.ind_inc.B)}（${proIncPct.toFixed(1)}%）` : "")
++ (perf.hasCrossStore ? `<br/><span style='color:var(--warning)'>注：含部分跨店合并核算月份</span>` : "")
 : "";
 const tierHtml = tgt && gmvTier && incTier ? `
 <div class="w-full md:w-96 space-y-2.5">
@@ -1911,8 +2150,8 @@ const tierHtml = tgt && gmvTier && incTier ? `
 </div>
 <div class="space-y-1 cursor-help" data-tip="${esc(incTip)}">
 <div class="flex justify-between gap-2 text-xs tabular-nums">
-<span class="text-[var(--muted-foreground)]">${isAll ? "2026全年个人净收入 B目标" : `${esc(monthLabel(STATE.month))}个人净收入 B目标`}</span>
-<span class="font-medium">${fmtWan(agg.estIncome)} / ${fmtWanVal(tgt.ind_inc.B)}（${incTier.pctOfB.toFixed(1)}%）</span>
+<span class="text-[var(--muted-foreground)]">${isAll ? "2026全年个人实际净收入 B目标" : `${esc(monthLabel(STATE.month))}个人实际净收入 B目标`}</span>
+<span class="font-medium">${fmtWan(perf.actualIncome)} / ${fmtWanVal(tgt.ind_inc.B)}（${incTier.pctOfB.toFixed(1)}%）</span>
 </div>
 <div class="h-2 rounded-full bg-[var(--content)] overflow-hidden">
 <div class="h-full rounded-full" style="width:${Math.min(100, incTier.pctOfB)}%; background:var(${tierColorVar(incTier.code)})"></div>
@@ -1943,25 +2182,26 @@ ${tierHtml}
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-1">
 <div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">累计 GMV</div><div class="text-base font-semibold tabular-nums mt-0.5">${isAll ? fmtWan(agg.gmv) : fmtCurrency(agg.gmv)}</div>${tgt && gmvTier ? `<div class="text-xs text-[var(--muted-foreground)] tabular-nums">B ${fmtWanShort(tgt.ind_gmv.B)} · ${gmvTier.pctOfB.toFixed(1)}%</div>` : ""}</div>
-<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">估净收入 / B目标</div><div class="text-base font-semibold tabular-nums mt-0.5">${isAll ? fmtWan(agg.estIncome) : fmtCurrency(agg.estIncome)}</div>${tgt && incTier ? `<div class="text-xs text-[var(--muted-foreground)] tabular-nums">B ${fmtWanShort(tgt.ind_inc.B)} · ${incTier.pctOfB.toFixed(1)}%</div>` : ""}</div>
+<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">实际销售（实销）</div><div class="text-base font-semibold tabular-nums mt-0.5">${isAll ? fmtWan(perf.actualSales) : fmtCurrency(perf.actualSales)}</div><div class="text-xs text-[var(--muted-foreground)]">${esc(perf.hasSettled ? (perf.hasEstimated ? "含12月暂估" : "已月结") : "12月暂估")}</div></div>
+<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">实际净收入 / B目标</div><div class="text-base font-semibold tabular-nums mt-0.5">${isAll ? fmtWan(perf.actualIncome) : fmtCurrency(perf.actualIncome)}</div>${tgt && incTier ? `<div class="text-xs text-[var(--muted-foreground)] tabular-nums">B ${fmtWanShort(tgt.ind_inc.B)} · ${incTier.pctOfB.toFixed(1)}%</div>` : ""}</div>
+<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">实际退货率</div><div class="text-base font-semibold tabular-nums mt-0.5" style="color:${perf.actualRr != null && perf.actualRr >= 0.4 ? "var(--warning)" : "inherit"}">${perf.actualRr != null ? (perf.actualRr * 100).toFixed(1) + "%" : "未月结"}</div><div class="text-xs text-[var(--muted-foreground)] tabular-nums">${tgt && tgt.rr != null ? `计划 ${(tgt.rr * 100).toFixed(0)}%` : (perf.hasCrossStore ? "含跨店合并月" : "1–11月月结")}</div></div>
 <div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">成交单量 / 客单价</div><div class="text-base font-semibold tabular-nums mt-0.5">${fmtInt(agg.orders)} 单</div><div class="text-xs text-[var(--muted-foreground)] tabular-nums">客单价 ${fmtCurrency(agg.aov)}</div></div>
-<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">有效整体 ROI</div><div class="text-base font-semibold tabular-nums mt-0.5">${agg.validRoi != null ? agg.validRoi.toFixed(2) : "—"}</div><div class="text-xs text-[var(--muted-foreground)] tabular-nums">${agg.validRoiShiftsCount}场有效样本</div></div>
-<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">增粉率 / 互动率</div><div class="text-base font-semibold tabular-nums mt-0.5">${fmtPct(agg.fanRate)} / ${fmtPct(agg.interactRate)}</div></div>
-<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">人均看播 / 小时产出</div><div class="text-base font-semibold tabular-nums mt-0.5">${fmtDuration(agg.watchSec)} / ${fmtCurrency(agg.gmvPerHour)}</div></div>
+<div class="bg-[var(--content)] rounded-lg p-3"><div class="text-xs text-[var(--muted-foreground)]">有效 ROI / 小时产出</div><div class="text-base font-semibold tabular-nums mt-0.5">${agg.validRoi != null ? agg.validRoi.toFixed(2) : "—"} / ${fmtCurrency(agg.gmvPerHour)}</div><div class="text-xs text-[var(--muted-foreground)] tabular-nums">增粉 ${fmtPct(agg.fanRate)} · ${agg.validRoiShiftsCount}场样本</div></div>
 </div>
 </section>
 <section class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
 <div class="space-y-0.5">
-<h3 class="text-base font-semibold">${isAll ? `2026年 1–12月 月度${isInc ? "估净收入" : "成交额"}走势 vs 个人B目标（点击柱条下钻该月）` : `${esc(monthLabel(STATE.month))} 每场成交额与 ROI 走势`}</h3>
-${isAll ? `<span class="inline-flex items-center gap-1.5 text-xs text-[var(--muted-foreground)]"><span class="w-3 h-0.5 inline-block" style="background:var(--warning)"></span>个人B${isInc ? "净收入" : "GMV"}目标(虚线)</span>` : ""}
+<h3 class="text-base font-semibold">${isAll ? `2026年 1–12月 月度${isInc ? "实际净收入" : (isSales ? "实销与退货率" : "成交额")}走势${isSales ? "（柱标：实销/退货率）" : " vs 个人B目标"}` : `${esc(monthLabel(STATE.month))} 每场成交额与 ROI 走势`}</h3>
+${isAll && !isSales ? `<span class="inline-flex items-center gap-1.5 text-xs text-[var(--muted-foreground)]"><span class="w-3 h-0.5 inline-block" style="background:var(--warning)"></span>个人B${isInc ? "净收入" : "GMV"}目标(虚线) · 1–11月已月结 / 12月暂估</span>` : (isAll ? `<span class="text-xs text-[var(--muted-foreground)]">1–11月月结实销（半透明柱为12月暂估）· 点击柱条下钻该月</span>` : "")}
 </div>
 ${isAll ? `<div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--content)] p-0.5 self-start">
-<button type="button" data-target-lens="gmv" class="px-3 py-1 rounded-md text-xs font-medium ${!isInc ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)]"}">GMV口径</button>
-<button type="button" data-target-lens="inc" class="px-3 py-1 rounded-md text-xs font-medium ${isInc ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)]"}">净收入口径</button>
+<button type="button" data-profile-lens="gmv" class="px-3 py-1 rounded-md text-xs font-medium ${pLens === "gmv" ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)]"}">GMV口径</button>
+<button type="button" data-profile-lens="sales" class="px-3 py-1 rounded-md text-xs font-medium ${isSales ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)]"}">实销口径</button>
+<button type="button" data-profile-lens="inc" class="px-3 py-1 rounded-md text-xs font-medium ${isInc ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)]"}">净收入口径</button>
 </div>` : ""}
 </div>
-<div class="w-full overflow-x-auto">${isAll ? buildProfileMonthlySvg(allYearStShifts, st.id, STATE.targetLens) : buildProfileShiftSvg(periodShifts)}</div>
+<div class="w-full overflow-x-auto">${isAll ? buildProfileMonthlySvg(allYearStShifts, st.id, pLens) : buildProfileShiftSvg(periodShifts)}</div>
 </section>
 <section class="grid grid-cols-1 lg:grid-cols-12 gap-4">
 <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
@@ -2053,26 +2293,66 @@ const indField = isInc ? "ind_inc" : "ind_gmv";
 const unitLabel = isInc ? "净收入" : "GMV";
 const months = Array.from({ length: 12 }, (_, i) => `${y}-${String(i + 1).padStart(2, "0")}`);
 const taxDiv = (DATA.targets && DATA.targets.tax_divisor) || 1.13;
-// Compute 2026 actuals for BOTH GMV and Net Income simultaneously (empty for 2027)
+// Compute 2026 actuals using settled 1-11月 sales/income/return rates + 12月 estimated
 const hasActual = y === "2026";
+const settled26Set = new Set(getSettledMonths("2026"));
 const actualTeamGmvByMo = hasActual ? {} : null;
 const actualTeamIncByMo = hasActual ? {} : null;
+const actualTeamSalesByMo = hasActual ? {} : null;
+const actualTeamRrByMo = hasActual ? {} : null;
 const actualByStMoGmv = {};
 const actualByStMoInc = {};
+const actualByStMoSales = {};
+const actualByStMoRr = {};
+const actualByStMoCross = {};
+let settled26AnnualRr = null;
 if (hasActual) {
-months.forEach(mk => { actualTeamGmvByMo[mk] = 0; actualTeamIncByMo[mk] = 0; });
+months.forEach(mk => { actualTeamGmvByMo[mk] = 0; actualTeamIncByMo[mk] = 0; actualTeamSalesByMo[mk] = 0; actualTeamRrByMo[mk] = null; });
 SHIFTS.filter(s => s.y === 2026 && s.rec).forEach(s => {
 const gmvWan = (s.gmv || 0) / 10000;
-const incWan = ((s.gmv || 0) * (1 - getMonthReturnRate("2026", s.m)) / taxDiv) / 10000;
+const rr = getMonthReturnRate("2026", s.m);
+const salesWan = ((s.gmv || 0) * (1 - rr)) / 10000;
+const incWan = ((s.gmv || 0) * (1 - rr) / taxDiv) / 10000;
 actualTeamGmvByMo[s.m] = (actualTeamGmvByMo[s.m] || 0) + gmvWan;
-actualTeamIncByMo[s.m] = (actualTeamIncByMo[s.m] || 0) + incWan;
 actualByStMoGmv[s.s] = actualByStMoGmv[s.s] || {};
 actualByStMoInc[s.s] = actualByStMoInc[s.s] || {};
+actualByStMoSales[s.s] = actualByStMoSales[s.s] || {};
 actualByStMoGmv[s.s][s.m] = (actualByStMoGmv[s.s][s.m] || 0) + gmvWan;
+if (!settled26Set.has(s.m)) {
+actualTeamSalesByMo[s.m] = (actualTeamSalesByMo[s.m] || 0) + salesWan;
+actualTeamIncByMo[s.m] = (actualTeamIncByMo[s.m] || 0) + incWan;
+actualByStMoSales[s.s][s.m] = (actualByStMoSales[s.s][s.m] || 0) + salesWan;
 actualByStMoInc[s.s][s.m] = (actualByStMoInc[s.s][s.m] || 0) + incWan;
+}
+});
+const s26 = DATA.settlement && DATA.settlement["2026"];
+if (s26) {
+settled26AnnualRr = s26.annual ? s26.annual.rr : null;
+(s26.settled_months || []).forEach(mk => {
+const mm = s26.months[mk];
+if (mm) {
+actualTeamSalesByMo[mk] = (mm.sales || 0) / 10000;
+actualTeamIncByMo[mk] = (mm.income || 0) / 10000;
+actualTeamRrByMo[mk] = mm.rr;
+}
+Object.keys(s26.streamers || {}).forEach(sid => {
+const sm = s26.streamers[sid][mk];
+if (sm) {
+actualByStMoSales[sid] = actualByStMoSales[sid] || {};
+actualByStMoInc[sid] = actualByStMoInc[sid] || {};
+actualByStMoRr[sid] = actualByStMoRr[sid] || {};
+actualByStMoCross[sid] = actualByStMoCross[sid] || {};
+actualByStMoSales[sid][mk] = (sm.sales || 0) / 10000;
+actualByStMoInc[sid][mk] = (sm.income || 0) / 10000;
+actualByStMoRr[sid][mk] = sm.rr;
+actualByStMoCross[sid][mk] = !!sm.cross;
+}
+});
 });
 }
+}
 const totalActGmvWan = hasActual ? Object.values(actualTeamGmvByMo).reduce((a, b) => a + b, 0) : 0;
+const totalActSalesWan = hasActual ? Object.values(actualTeamSalesByMo).reduce((a, b) => a + b, 0) : 0;
 const totalActIncWan = hasActual ? Object.values(actualTeamIncByMo).reduce((a, b) => a + b, 0) : 0;
 const teamGmvTier = hasActual ? getGmvTierInfo(totalActGmvWan, yObj.annual.team_gmv) : null;
 const teamIncTier = hasActual ? getGmvTierInfo(totalActIncWan, yObj.annual.team_inc) : null;
@@ -2106,9 +2386,10 @@ ${hasActual
 ${gmvTierBadgeHtml(teamGmvTier)}
 </div>
 <div class="flex flex-wrap items-center justify-between gap-1.5">
-<span class="text-sm font-semibold tabular-nums">估净收入 ${fmtWanVal(totalActIncWan)}</span>
+<span class="text-sm font-semibold tabular-nums">实际净收入 ${fmtWanVal(totalActIncWan)}</span>
 ${gmvTierBadgeHtml(teamIncTier)}
-</div>`
+</div>
+<div class="text-xs text-[var(--muted-foreground)] tabular-nums">实销 ${fmtWanVal(totalActSalesWan)}${settled26AnnualRr != null ? ` · 1–11月退货率 ${(settled26AnnualRr * 100).toFixed(1)}%` : ""}</div>`
 : `<div class="text-2xl font-semibold tabular-nums">¥0 <span class="text-sm font-normal text-[var(--muted-foreground)]">/ ¥0</span></div>
 <div class="text-xs text-[var(--muted-foreground)]">待 2027 年复盘数据填报后自动统计</div>`}
 </div>
@@ -2178,7 +2459,11 @@ const actI = smI[mk] || 0;
 if (act > 0) {
 totAct += act; proB += tgtB; actCnt += 1;
 const pct = (act / tgtB) * 100;
-const tip = `<strong>${esc(st.short_name)} · ${Number(mk.split("-")[1])}月</strong><br/>GMV: <b>${fmtWanVal(actG)}</b> / B ${fmtWanVal(gmvB)}（${((actG / gmvB) * 100).toFixed(1)}%）<br/>估净收入: <b>${fmtWanVal(actI)}</b> / B ${fmtWanVal(incB)}（${((actI / incB) * 100).toFixed(1)}%）`;
+const actS = (actualByStMoSales[st.id] || {})[mk] || 0;
+const actR = (actualByStMoRr[st.id] || {})[mk];
+const isCross = (actualByStMoCross[st.id] || {})[mk];
+const isSet = settled26Set.has(mk);
+const tip = `<strong>${esc(st.short_name)} · ${Number(mk.split("-")[1])}月（${isSet ? "已月结" : "12月暂估"}）</strong><br/>GMV: <b>${fmtWanVal(actG)}</b> / B ${fmtWanVal(gmvB)}（${((actG / gmvB) * 100).toFixed(1)}%）<br/>实销: <b>${fmtWanVal(actS)}</b>${actR != null ? ` · 退货率 <b>${(actR * 100).toFixed(1)}%</b>` : ""}<br/>${isSet ? "实际净收入" : "估净收入"}: <b>${fmtWanVal(actI)}</b> / B ${fmtWanVal(incB)}（${((actI / incB) * 100).toFixed(1)}%）${isCross ? "<br/><span style='color:var(--warning)'>注：含部分跨店合并核算</span>" : ""}`;
 return `<td class="px-1.5 py-2 text-center whitespace-nowrap cursor-help" style="${cellBg(pct)}" data-tip="${esc(tip)}"><div class="font-medium">${act.toFixed(1)}</div><div class="text-xs opacity-75">${pct.toFixed(0)}%</div></td>`;
 }
 return `<td class="px-1.5 py-2 text-center text-[var(--muted-foreground)] whitespace-nowrap"><div>—</div><div class="text-xs">${Math.round(tgtB)}w</div></td>`;
@@ -2217,7 +2502,7 @@ ${cells}
 <span class="text-xs text-[var(--muted-foreground)]">点击月份可切换至该月查看明细 · B / A / S / X 同时展示</span>
 </div>
 <div class="overflow-x-auto">
-<table class="w-full text-xs border-collapse min-w-[1180px]">
+<table class="w-full text-xs border-collapse min-w-[1260px]">
 <thead>
 <tr class="bg-[var(--content)] text-[var(--muted-foreground)] border-b border-[var(--border)]">
 <th class="text-left px-3.5 py-2 font-medium">月份</th>
@@ -2226,7 +2511,7 @@ ${cells}
 <th class="text-right px-2.5 py-2 font-medium">个人 GMV (B/A/S/X)</th>
 <th class="text-right px-2.5 py-2 font-medium">团队净收入 (B/A/S/X)</th>
 <th class="text-right px-2.5 py-2 font-medium">个人净收入 (B/A/S/X)</th>
-<th class="text-right px-2.5 py-2 font-medium">团队实际 (GMV / 净收入)</th>
+<th class="text-right px-2.5 py-2 font-medium">团队实际 (GMV / 实销 / 净收入)</th>
 <th class="text-right px-3.5 py-2 font-medium">GMV / 收入达成</th>
 </tr>
 </thead>
@@ -2235,29 +2520,35 @@ ${months.map(mk => {
 const m = yObj.months[mk];
 const tg = m.team_gmv, ig = m.ind_gmv;
 const ti = m.team_inc, ii = m.ind_inc;
+const isSet = hasActual && settled26Set.has(mk);
 const actG = hasActual ? (actualTeamGmvByMo[mk] || 0) : 0;
+const actS = hasActual ? (actualTeamSalesByMo[mk] || 0) : 0;
 const actI = hasActual ? (actualTeamIncByMo[mk] || 0) : 0;
+const actRr = hasActual ? actualTeamRrByMo[mk] : null;
 const gmvT = hasActual ? getGmvTierInfo(actG, tg) : null;
 const incT = hasActual ? getGmvTierInfo(actI, ti) : null;
+const rrCell = isSet && actRr != null
+? `<span title="计划退货率 ${(m.rr * 100).toFixed(0)}%">${m.hc}人 · 实${(actRr * 100).toFixed(1)}%</span>`
+: `${m.hc}人 · 计${(m.rr * 100).toFixed(0)}%`;
 return `<tr class="row-hover cursor-pointer" data-jump-month="${mk}">
 <td class="px-3.5 py-2 font-medium text-[var(--link)] whitespace-nowrap">${m.label}${m.adjusted ? `<span class="text-xs text-[var(--muted-foreground)] ml-1">(调整后)</span>` : ""}</td>
-<td class="px-2 py-2 text-center whitespace-nowrap">${m.hc}人 · ${(m.rr * 100).toFixed(0)}%</td>
+<td class="px-2 py-2 text-center whitespace-nowrap">${rrCell}</td>
 <td class="px-2.5 py-2 text-right whitespace-nowrap"><b>${tg.B.toFixed(1)}</b> / ${tg.A.toFixed(1)} / ${tg.S.toFixed(1)} / ${tg.X.toFixed(1)}</td>
 <td class="px-2.5 py-2 text-right whitespace-nowrap text-[var(--muted-foreground)]"><b>${ig.B.toFixed(1)}</b> / ${ig.A.toFixed(1)} / ${ig.S.toFixed(1)} / ${ig.X.toFixed(1)}</td>
 <td class="px-2.5 py-2 text-right whitespace-nowrap"><b>${ti.B.toFixed(1)}</b> / ${ti.A.toFixed(1)} / ${ti.S.toFixed(1)} / ${ti.X.toFixed(1)}</td>
 <td class="px-2.5 py-2 text-right whitespace-nowrap text-[var(--muted-foreground)]"><b>${ii.B.toFixed(1)}</b> / ${ii.A.toFixed(1)} / ${ii.S.toFixed(1)} / ${ii.X.toFixed(1)}</td>
-<td class="px-2.5 py-2 text-right whitespace-nowrap">${hasActual ? `<div class="font-semibold">${fmtWanVal(actG)}</div><div class="text-xs text-[var(--muted-foreground)]">净 ${fmtWanVal(actI)}</div>` : `<span class="text-[var(--muted-foreground)]">待录入</span>`}</td>
+<td class="px-2.5 py-2 text-right whitespace-nowrap">${hasActual ? `<div class="font-semibold">${fmtWanVal(actG)}</div><div class="text-xs text-[var(--muted-foreground)]">实销 ${fmtWanShort(actS)} · 净 ${fmtWanVal(actI)}（${isSet ? "实结" : "暂估"}）</div>` : `<span class="text-[var(--muted-foreground)]">待录入</span>`}</td>
 <td class="px-3.5 py-2 text-right whitespace-nowrap">${gmvT && incT ? `<div>${gmvTierBadgeHtml(gmvT)}</div><div class="text-xs text-[var(--muted-foreground)] mt-0.5">收入 ${incT.code === "未达B" ? "未达B" : incT.code + "档"} ${incT.pctOfB.toFixed(1)}%</div>` : `<span class="text-[var(--muted-foreground)]">0.0% / 0.0%</span>`}</td>
 </tr>`;
 }).join("")}
 <tr class="bg-[var(--content)] font-semibold">
 <td class="px-3.5 py-2.5 whitespace-nowrap">全年汇总</td>
-<td class="px-2 py-2.5 text-center whitespace-nowrap">${y === "2026" ? "4→5人" : "5人"}</td>
+<td class="px-2 py-2.5 text-center whitespace-nowrap">${y === "2026" ? `4→5人${settled26AnnualRr != null ? ` · 实${(settled26AnnualRr * 100).toFixed(1)}%` : ""}` : "5人"}</td>
 <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${yObj.annual.team_gmv.B.toFixed(2)} / ${yObj.annual.team_gmv.A.toFixed(2)} / ${yObj.annual.team_gmv.S.toFixed(2)} / ${yObj.annual.team_gmv.X.toFixed(2)}</td>
 <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${yObj.annual.ind_gmv.B.toFixed(2)} / ${yObj.annual.ind_gmv.A.toFixed(2)} / ${yObj.annual.ind_gmv.S.toFixed(2)} / ${yObj.annual.ind_gmv.X.toFixed(2)}</td>
 <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${yObj.annual.team_inc.B.toFixed(2)} / ${yObj.annual.team_inc.A.toFixed(2)} / ${yObj.annual.team_inc.S.toFixed(2)} / ${yObj.annual.team_inc.X.toFixed(2)}</td>
 <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${yObj.annual.ind_inc.B.toFixed(2)} / ${yObj.annual.ind_inc.A.toFixed(2)} / ${yObj.annual.ind_inc.S.toFixed(2)} / ${yObj.annual.ind_inc.X.toFixed(2)}</td>
-<td class="px-2.5 py-2.5 text-right whitespace-nowrap">${hasActual ? `<div>${fmtWanVal(totalActGmvWan)}</div><div class="text-xs font-normal text-[var(--muted-foreground)]">净 ${fmtWanVal(totalActIncWan)}</div>` : "¥0 / ¥0"}</td>
+<td class="px-2.5 py-2.5 text-right whitespace-nowrap">${hasActual ? `<div>${fmtWanVal(totalActGmvWan)}</div><div class="text-xs font-normal text-[var(--muted-foreground)]">实销 ${fmtWanShort(totalActSalesWan)} · 净 ${fmtWanVal(totalActIncWan)}</div>` : "¥0 / ¥0"}</td>
 <td class="px-3.5 py-2.5 text-right whitespace-nowrap">${teamGmvTier && teamIncTier ? `<div>${gmvTierBadgeHtml(teamGmvTier)}</div><div class="text-xs font-normal text-[var(--muted-foreground)] mt-0.5">收入 ${teamIncTier.code === "未达B" ? "未达B" : teamIncTier.code + "档"} ${teamIncTier.pctOfB.toFixed(1)}%</div>` : "0.0% / 0.0%"}</td>
 </tr>
 </tbody>
@@ -2403,10 +2694,17 @@ const followSection = `
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
 ${ctrlMeta.map(c => {
 const [ord, gmv] = sumCtrl(c.id);
+let csG = 0, csS = 0, csFold = 0;
+getSettledMonths("2026").forEach(mk => {
+const cm = getControllerMonthSettlement("2026", mk, c.id);
+if (cm) { csG += cm.gmv || 0; csS += cm.sales || 0; csFold += cm.folded_income || 0; }
+});
+const csRr = csG > 0 ? (1 - csS / csG) : null;
 return `<div class="bg-[var(--content)] border border-[var(--border)] rounded-lg p-3.5 space-y-1">
 <div class="flex items-center justify-between text-xs"><span class="font-semibold text-sm text-[var(--foreground)]">${esc(c.name)}</span><span class="text-[var(--muted-foreground)]">${esc(c.desc)}</span></div>
 <div class="text-2xl font-semibold tabular-nums">${fmtWan(gmv)}</div>
 <div class="text-xs text-[var(--muted-foreground)] tabular-nums">跟播总单量：${fmtInt(ord)} 单</div>
+${csS > 0 ? `<div class="text-xs text-[var(--foreground)] tabular-nums pt-0.5 border-t border-[var(--border)]">1–11月实销 <b>${fmtWan(csS)}</b> · 折算收入 <b>${fmtWan(csFold)}</b>${csRr != null ? ` · 退货率 ${(csRr * 100).toFixed(1)}%` : ""}</div>` : ""}
 </div>`;
 }).join("")}
 </div>
@@ -2425,9 +2723,12 @@ ${ctrlMeta.map(c => {
 const [to, tg] = sumCtrl(c.id);
 return `<tr class="row-hover">
 <td class="px-3 py-2 font-medium whitespace-nowrap">${esc(c.name)}</td>
-${months12.map(m => {
+${months12.map((m, idx) => {
 const [o, g] = DATA.controller_monthly[c.id][m] || [0, 0];
-return `<td class="px-2 py-2 text-right whitespace-nowrap">${o > 0 ? `<div>${fmtInt(o)}单</div><div class="text-[var(--muted-foreground)]">${(g / 10000).toFixed(1)}w</div>` : "—"}</td>`;
+const mk = `2026-${String(idx + 1).padStart(2, "0")}`;
+const cm = getControllerMonthSettlement("2026", mk, c.id);
+const cTip = cm ? `<strong>${esc(c.name)} · 2026年${m}</strong><br/>跟播订单: ${fmtInt(o)}单（${fmtWan(g)}）<br/>月结实销: <b>${fmtWan(cm.sales)}</b><br/>折算收入(50%): <b>${fmtWan(cm.folded_income)}</b><br/>退货率: <b>${cm.rr != null ? (cm.rr * 100).toFixed(1) + "%" : "—"}</b>` : "";
+return `<td class="px-2 py-2 text-right whitespace-nowrap${cm ? " cursor-help" : ""}" ${cTip ? `data-tip="${esc(cTip)}"` : ""}>${o > 0 ? `<div>${fmtInt(o)}单</div><div class="text-[var(--muted-foreground)]">${(g / 10000).toFixed(1)}w</div>` : "—"}</td>`;
 }).join("")}
 <td class="px-3 py-2 text-right font-semibold whitespace-nowrap"><div>${fmtInt(to)}单</div><div class="text-[var(--muted-foreground)]">${fmtWan(tg)}</div></td>
 </tr>`;
@@ -2660,11 +2961,12 @@ const sourceCard = (src, tagLabel) => `
 <div class="pt-1">${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[var(--link)] hover:underline">打开腾讯文档 ↗</a>` : `<span class="text-xs text-[var(--muted-foreground)]">本地永久归档</span>`}</div>
 </div>`;
 return `
-<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
 ${sourceCard(sources["2026_review"], "2026全年复盘源")}
 ${sourceCard(sources["2027_review"], "2027年复盘源")}
 ${sourceCard(sources.overtime, "加班补贴源（双年）")}
 ${sourceCard(sources.targets, "业绩目标源（双年）")}
+${sources.monthly_settlement ? sourceCard(sources.monthly_settlement, "月度实销核算源") : ""}
 </section>
 <section class="bg-[var(--card)] border border-[var(--border)] rounded-xl px-4 sm:px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
 <div class="space-y-1">
@@ -2742,6 +3044,7 @@ ${an.negative_ad_spend.map(x => `<tr><td class="px-4 py-2 whitespace-nowrap">${e
 <p>• <b>待补录成交排班</b>：${an.pending_shifts.length
 ? `${esc(an.pending_shifts[0].date)} ${esc(an.pending_shifts[0].slot)} – ${esc(an.pending_shifts[an.pending_shifts.length - 1].date)} ${esc(an.pending_shifts[an.pending_shifts.length - 1].slot)} 共 ${an.pending_shifts.length} 场尚未填入成交额/单量，默认排除以免误算为 0。`
 : `当前全部排班均已录入成交数据。`}</p>
+<p>• <b>1–11月月结核算口径</b>：已导入 2026 年 1–11 月实际销售（实销）、实际净收入与实际退货率（仅提取业务核算指标，已彻底剔除任何个人薪酬/提成及非官旗人员）；部分主播在跨店播月份存在合并核算（悬停可见提示）；12 月未月结暂按计划退货率 50% 估算，后续每月上传后增量更新。</p>
 <p>• <b>1–11月历史归档</b>：${esc(an.hidden_notice.doc1_note)}</p>
 <p>• <b>加班表隐藏行</b>：${esc(an.hidden_notice.doc2_note)}</p>
 </section>
@@ -2812,6 +3115,7 @@ function wireContentEvents(c) {
 c.querySelectorAll("[data-rank-metric]").forEach(el => el.addEventListener("click", () => { STATE.rankMetric = el.dataset.rankMetric; renderAll(); }));
 c.querySelectorAll("[data-trend-mode]").forEach(el => el.addEventListener("click", () => { STATE.trendMode = el.dataset.trendMode; STATE.focusStreamer = null; renderAll(); }));
 c.querySelectorAll("[data-target-lens]").forEach(el => el.addEventListener("click", () => { STATE.targetLens = el.dataset.targetLens; renderAll(); }));
+c.querySelectorAll("[data-profile-lens]").forEach(el => el.addEventListener("click", () => { STATE.profileLens = el.dataset.profileLens; renderAll(); }));
 c.querySelectorAll("[data-focus-streamer]").forEach(el => el.addEventListener("click", () => { const s = el.dataset.focusStreamer || null; STATE.focusStreamer = STATE.focusStreamer === s ? null : s; renderAll(); }));
 c.querySelectorAll("[data-open-streamer]").forEach(el => el.addEventListener("click", () => { hideTooltip(); STATE.selectedStreamer = el.dataset.openStreamer; STATE.profileShowAll = false; STATE.tab = "profile"; renderAll(); window.scrollTo({ top: 0, behavior: "smooth" }); }));
 c.querySelectorAll("[data-select-streamer]").forEach(el => el.addEventListener("click", () => { STATE.selectedStreamer = el.dataset.selectStreamer; STATE.profileShowAll = false; renderAll(); }));
